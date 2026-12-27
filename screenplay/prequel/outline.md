@@ -151,7 +151,7 @@ Alalu's daughter confronts him near the launch complex and urges surrender. He a
 Alalu enters the armed spacecraft and activates its systems. Security closes the launch route; he uses the vessel's missile capability to force a path without firing on the city. Ea recognizes the flight plan as a trajectory toward the Hammered Bracelet. **Pays main-film setup: Alalu escapes in a nuclear-armed craft.**
 
 ### Scene 35 — Beyond the Bracelet (3 pages)
-Alalu applies observations from the lost fleet and survives the debris passage by accepting damage to his chariot. With no route back, he selects the seventh planet described in the Beginning account. Hook-out: blue-white Earth fills his damaged viewport. **Pays P05 and P10; completes the escape.**
+Alalu follows observations from the lost fleet until turning debris closes the route. He uses the chariot's Weapons of Terror to blast open a passage, repeating the act Ea will later condemn. The blasts damage his own craft and leave the route more dangerous behind him. With no way back, he selects the seventh planet described in the Beginning account. Hook-out: blue-white Earth fills his damaged viewport. **Pays P05 and P10; completes the escape.**
 
 ## Sequence 8 — The Seventh Planet, pages 98–108
 
@@ -179,7 +179,7 @@ Alalu contacts Nibiru, announces the gold, and demands that Anu heed his conditi
 - **Main-film archive:** The forbidden Alam record left behind in Scene 31 becomes part of the sealed archive Anu later gives Ea; its contents must remain unopened in Film I unless deliberately revised.
 - **Name continuity:** Ea remains Ea throughout the prequel. He becomes Enki only after the territorial assignments on Earth.
 - **Family continuity:** Ea's marriage to Alalu's daughter precedes the Earth mission and explains why Anu considers him a viable envoy to Alalu.
-- **Technology continuity:** The lost fleet informs Alalu's successful Bracelet crossing; Ea's later expedition uses the same accumulated navigation knowledge.
+- **Technology continuity:** The lost fleet informs Alalu's approach to the Bracelet, but he survives the crossing by blasting debris with the Weapons of Terror. Ea's later expedition uses accumulated navigation knowledge and the Water Thruster instead.
 
 ## Drafting dependencies
 
