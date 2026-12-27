@@ -6,7 +6,7 @@ An incremental screen adaptation of the material collected in this repository.
 
 ### 0. Nibiru: The First Exile — prequel
 
-Alalu rises during Nibiru's wars, adopts increasingly destructive measures to save its atmosphere, is deposed by Anu, and escapes to Earth. Young Ea's scientific skepticism establishes the values later tested as Enki.
+Alalu rises during Nibiru's later atmospheric and dynastic crisis, adopts increasingly destructive measures to save its atmosphere, is deposed by Anu, and escapes to Earth. Young Ea's scientific skepticism establishes the values later tested as Enki.
 
 ### 1. The Lost Book of Enki — main film
 
