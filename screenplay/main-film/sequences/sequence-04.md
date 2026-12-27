@@ -328,6 +328,89 @@ Both.
 
 Enki gives her a second pouch.
 
+EXT. EDIN - IRRIGATION WORKS - HIGH NOON
+
+The sun presses down on the work crews. A human woman stumbles with a full basket.
+
+An Anunnaki FOREMAN marks the delay.
+
+FOREMAN
+The west channel clears before the next measure.
+
+Adamu takes the woman's basket. Ti-Amat blocks him from lifting it alone.
+
+TI-AMAT
+Tired one decides.
+
+FOREMAN
+That was a lesson for the first pair, not a law for the works.
+
+TI-AMAT
+You agreed.
+
+FOREMAN
+Enlil agreed. He is not standing here.
+
+Enki arrives with Ningishzidda. The Foreman turns to him for support.
+
+Enki looks at the woman's swollen hands and the dust inside her water vessel.
+
+ENKI
+The channel remains after today. Her hands may not.
+
+FOREMAN
+The harvest does not remain if the water is late.
+
+Adamu studies the gate wheels. He opens the upper gate for a short pulse, then closes it.
+
+Water spills into a side channel and floods the fallow strip beside the workers.
+
+FOREMAN
+That field is not assigned irrigation.
+
+Adamu points to the dry wheel on the lower gate. He opens the lower gate next. The pulse travels down both channels and clears the silt without another carrying crew.
+
+ADAMU
+Water works. People rest.
+
+The Foreman watches the silt break apart.
+
+FOREMAN
+That uses more water than the schedule permits.
+
+TI-AMAT
+The schedule drinks?
+
+Enki hides a laugh behind a cough.
+
+Enlil approaches from the far end of the channel. He has heard enough.
+
+ENLIL
+The schedule does not drink. The city does.
+
+Ti-Amat holds her ground.
+
+TI-AMAT
+The people are the city too.
+
+Enlil looks at the resting workers and the cleared channel.
+
+ENLIL
+Record the water used. Record the labor saved. If the figures favor Adamu's method, it becomes a procedure.
+
+FOREMAN
+And rest?
+
+ENLIL
+A procedure for rest as well. Measured by the heat, not by whether an officer enjoys watching someone work.
+
+The Foreman takes the tablet. Enlil gives the woman his own water vessel.
+
+ENLIL (CONT'D)
+But no one changes a gate without recording who changed it.
+
+Adamu accepts the condition. Ti-Amat does not look away until Enlil meets her gaze.
+
 EXT. EDIN - ORCHARD - DAY
 
 Enlil walks beneath the trees with the bent irrigation pin in his hand.
@@ -423,7 +506,7 @@ You did this because you knew I would refuse.
 ENKI
 Yes.
 
-The admission costs Enki more than the argument.
+Enki looks down at the apron. When he raises his head, he does not defend himself.
 
 Enlil picks up the apron.
 
@@ -456,7 +539,7 @@ By what right?
 
 Enki looks at him.
 
-Enlil hears his own question.
+Enlil's hand stops above the tablet. He closes it without entering another figure.
 
 ENLIL (CONT'D)
 That is the boundary. Once I claim the right, there is no part of their lives we have not claimed.
@@ -508,7 +591,127 @@ Enki has no answer.
 
 Enlil turns away from the wall.
 
+Ninki is waiting at the bottom of the steps.
+
+NINKI
+You ordered them out without food.
+
+ENLIL
+Enki carries seed. The Abzu has water.
+
+NINKI
+The channel from the Edin feeds the ground where you sent them.
+
+Enlil stops.
+
+NINKI (CONT'D)
+Will you close it because they crossed your fence?
+
+ENLIL
+I ordered their residence changed. I did not order their death.
+
+NINKI
+A command travels farther than your intention.
+
+Enlil looks toward the watermaster's station.
+
+ENLIL
+The eastern channel remains open. I will send the allocation in writing so no officer improves my order by closing it.
+
+NINKI
+And the child when it comes?
+
+ENLIL
+Will be born outside the Edin.
+
+NINKI
+That was not what I asked.
+
+Enlil faces her.
+
+ENLIL
+The child will eat from the same allocation as its parents. No ration officer will ask which womb carried it.
+
+Ninki accepts the order, not the reasoning behind it.
+
+NINKI
+Write that too.
+
 EXT. ABZU - HUMAN SETTLEMENT - DAY
+
+Enki scratches a settlement plan into damp clay: identical houses in straight rows, a common storehouse, and a channel controlled from a single gate.
+
+Adamu studies the drawing. Ti-Amat studies the land.
+
+ENKI
+The first house here. The second beside it. The storehouse remains above the flood line.
+
+TI-AMAT
+Where is the garden?
+
+ENKI
+After the houses.
+
+Ti-Amat points to the low ground.
+
+TI-AMAT
+Garden before walls. Roots tell water where to stand.
+
+ENKI
+Roots do not stop a flood.
+
+ADAMU
+Reeds slow it.
+
+Adamu places a line of reeds along the drawing's outer edge.
+
+Enki looks at the wild marsh beyond them.
+
+ENKI
+You want to leave the reeds inside the settlement.
+
+TI-AMAT
+Outside the houses. Inside the water.
+
+Enki redraws the outer line around the reeds.
+
+A small group of Earthling families arrives from the Abzu works to join the settlement. Enki assigns them houses by work crew.
+
+One EARTHLINE ELDER objects.
+
+EARTHLINE ELDER
+My brother's household works the same crew. His daughter is married to a fisherman. Are they to live apart because your rows are straight?
+
+ENKI
+The work crews share tools.
+
+EARTHLINE ELDER
+Families share food.
+
+Enki rubs out the assignments.
+
+ENKI
+Choose the houses. Record who takes responsibility for the common stores.
+
+TI-AMAT
+Who chooses the storekeeper?
+
+ENKI
+I do.
+
+The Elder waits.
+
+Enki sees the waiting faces.
+
+ENKI (CONT'D)
+Until you have chosen one yourselves.
+
+EARTHLINE ELDER
+Then write the date.
+
+Enki looks at the empty record.
+
+He writes a review date rather than a permanent command.
 
 Enki shows Adamu how to set a foundation stone. Ti-Amat clears ground for a garden.
 
