@@ -2427,7 +2427,7 @@ The first decision was mine. I have not assigned it to the dead.
 Lahama joins them from the memorial court.
 
 LAHAMA
-You once asked for prayer instead of action. Do not now ask for every detail because action has failed.
+You have assigned them a silence in which their families cannot follow the decision.
 
 ALALU
 You once asked for prayer instead of action. Do not now ask for every detail because action has failed.
