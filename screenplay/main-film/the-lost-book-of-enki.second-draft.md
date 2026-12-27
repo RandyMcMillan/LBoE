@@ -631,7 +631,7 @@ Ea returns the helmet.
 EA
 Keep it for my house at Eridu. I will need proof that you expected me.
 
-Ea boards. Through the closing hatch, he watches the child wave the reed helmet above the crowd.
+The child runs back to the crowd. Ea boards. Through the closing hatch, he watches the child wave the reed helmet above the crowd.
 
 INT. CELESTIAL CHARIOT - COMMAND CABIN - SPACE
 
@@ -743,7 +743,6 @@ Its broad belly strikes the sea.
 Water covers the sky.
 
 END OF SEQUENCE 1
-
 SEQUENCE 2: GOLD AND LABOR
 
 EXT. EARTH - OCEAN - DAY
@@ -1603,7 +1602,6 @@ ENKI
 Then fear it after we have kept them alive.
 
 END OF SEQUENCE 2
-
 SEQUENCE 3: THE HOUSE OF LIFE
 
 INT. ENLIL'S DWELLING - ABZU - NIGHT
@@ -2354,7 +2352,6 @@ They laugh.
 Enlil hears it and looks through the fence again.
 
 END OF SEQUENCE 3
-
 SEQUENCE 4: A FUTURE OF THEIR OWN
 
 EXT. EDIN - ORCHARD ENCLOSURE - DAY
@@ -3130,7 +3127,6 @@ Enki watches from the works as the first green shoots split the soil.
 For a moment the mine cages, the gold vessels, and Enlil's production schedules continue without him.
 
 END OF SEQUENCE 4
-
 SEQUENCE 5: GENERATIONS
 
 EXT. ABZU - HUMAN SETTLEMENT - DAY
@@ -3974,7 +3970,6 @@ ENKI
 The place where too much water is waiting.
 
 END OF SEQUENCE 5
-
 SEQUENCE 6: THE OATH
 
 EXT. SIPPAR - LANDING PLACE - DAY
@@ -4743,7 +4738,6 @@ ENKI
 Find Ziusudra's dwelling. Tonight.
 
 END OF SEQUENCE 6
-
 SEQUENCE 7: THE REED WALL
 
 INT. SHURUPPAK - ZIUSUDRA'S REED HUT - NIGHT
@@ -4782,7 +4776,7 @@ Then let the wall tell me why the ships are leaving.
 
 Enki's answer comes after a pause.
 
-ENKI (CONT'D)
+ENKI
 Abandon the house. Build a vessel. Roof it completely. The Sun must not be seen from inside.
 
 Ziusudra sits to reach the tablet Enki slides beneath the reeds.
@@ -4866,7 +4860,7 @@ And yours is to save the people close enough to hear you.
 ENKI
 Mine is to begin before the ice falls.
 
-Ziusudra opens the tablet.
+Ziusudra opens the tablet. Moonlight catches the vessel's shape.
 
 ZIUSUDRA
 If I refuse?
@@ -5665,7 +5659,6 @@ Something enormous strikes the vessel.
 The lamp goes out.
 
 END OF SEQUENCE 7
-
 SEQUENCE 8: WHAT SURVIVES
 
 INT. ZIUSUDRA'S VESSEL - DARKNESS
@@ -5767,7 +5760,7 @@ That was not what I asked.
 ZIUSUDRA
 No. I do not know how long.
 
-The Passenger releases him. The Passenger steps back. Others who waited for Ziusudra's promise turn toward Ninagal's next instruction.
+The Passenger releases him and steps back. Others who waited for Ziusudra's promise turn toward Ninagal's next instruction.
 
 The hull rolls less. Rain becomes a continuous drumming above them.
 
