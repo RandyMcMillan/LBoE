@@ -146,6 +146,90 @@ No boat leaves. No names will be added to the fleet because I cannot bear an emp
 
 One by one, the volunteers unfasten their flight harnesses.
 
+The Volunteer Captain remains with Alalu after the others leave.
+
+VOLUNTEER CAPTAIN
+Would you have gone?
+
+Alalu looks at Ea.
+
+ALALU
+Yes.
+
+EA
+That was never the question.
+
+ALALU
+It is the question crews ask when a king refuses them.
+
+EA
+A king's courage does not make their survival more likely.
+
+VOLUNTEER CAPTAIN
+My brother would have wanted me to try.
+
+EA
+Your brother sent a record so that trying would not require the same ignorance twice.
+
+The Captain removes the mission insignia and places it on the canceled order.
+
+VOLUNTEER CAPTAIN
+Then use it to keep someone alive.
+
+He leaves.
+
+Alalu turns to Ea.
+
+ALALU
+You would have gone alone.
+
+EA
+Yes.
+
+ALALU
+And left me with your last measurement and no scientist who understood it.
+
+EA
+So I refused to ask them. I did not refuse myself.
+
+ALALU
+You think that makes your choice cleaner.
+
+EA
+No. Only smaller.
+
+Alalu hands him the canceled order.
+
+ALALU
+Preserve it with the fleet record. Include my first command to launch.
+
+EA
+The public report?
+
+ALALU
+Can say the rescue was considered and rejected. Do not make me a ruler who never thought of saving them.
+
+EA
+And the first fleet order?
+
+Alalu takes longer.
+
+ALALU
+Include it in the technical record. The public announcement will carry the names first.
+
+Ea writes both decisions into the archive.
+
+EA
+When the next crew reads this, they will know you could refuse a launch.
+
+ALALU
+They will also know I authorized one.
+
+EA
+Yes.
+
+Alalu accepts the answer. Their partnership survives the rescue refusal, but no longer depends on agreement.
+
 EXT. AGADE - FLEET MEMORIAL COURT - DAY
 
 The names of the lost crews cover a wall. Families bring tools, flight badges, and bowls of grain that no one eats.
@@ -201,6 +285,87 @@ Alalu watches the Herald finish.
 ALALU
 Then I must keep the later announcements true.
 
+INT. CREW PARENT'S DWELLING - NIGHT
+
+The Crew Parent from the launch field lays out two places at a small table. The second place belongs to the captain who answered from the third boat.
+
+Alalu enters without attendants. He carries the rescue transcript and a navigation badge recovered from an earlier training exercise.
+
+CREW PARENT
+The badge is not my child's body.
+
+ALALU
+No.
+
+CREW PARENT
+The announcement says no explorer returned. The transcript says my child lived long enough to receive your course.
+
+ALALU
+Yes.
+
+CREW PARENT
+Did the course kill them?
+
+Alalu looks at the route drawn by Ea.
+
+ALALU
+The debris reached them. I cannot establish that another course would have saved them.
+
+CREW PARENT
+That is not the same as no.
+
+ALALU
+No.
+
+The Parent places the badge beside the empty plate.
+
+CREW PARENT
+You canceled the rescue boat.
+
+ALALU
+Yes.
+
+CREW PARENT
+Would you have canceled it if my child had been yours?
+
+Alalu sees the answer he wants to give and does not use it.
+
+ALALU
+I do not know.
+
+CREW PARENT
+At least that answer does not make my child evidence for your wisdom.
+
+The Parent reads the final recorded sentence.
+
+CREW PARENT (CONT'D)
+They said the record was not wasted. Was that before or after your course failed?
+
+ALALU
+Before the last impact.
+
+CREW PARENT
+Then leave the sentence unchanged.
+
+Alalu signs the transcript for release without editing.
+
+CREW PARENT
+And the next fleet?
+
+ALALU
+There will be no next fleet until the route can be defended to a crew.
+
+CREW PARENT
+You will find another remedy.
+
+ALALU
+Yes.
+
+CREW PARENT
+Then remember this room when it fails too.
+
+Alalu leaves the badge with the Parent. He takes no statement of gratitude back to the palace.
+
 INT. PALACE - RECORD PASSAGE - LATER
 
 Anu compares the public announcement with the observatory log. Ea watches him find the missing rescue report.
@@ -234,7 +399,7 @@ The first decision was mine. I have not assigned it to the dead.
 Lahama joins them from the memorial court.
 
 LAHAMA
-You once asked for prayer instead of action. Do not now ask for every detail because action has failed.
+You have assigned them a silence in which their families cannot follow the decision.
 
 ALALU
 You once asked for prayer instead of action. Do not now ask for every detail because action has failed.
