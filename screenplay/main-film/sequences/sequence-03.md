@@ -218,6 +218,80 @@ I said I needed your skill.
 NINMAH
 You needed someone who had given birth. Say that when you ask for the next procedure.
 
+INT. HOUSE OF LIFE - CARE WARD - DAY
+
+The failed beings occupy a shaded court beyond the procedure rooms. Some have water within reach. Others depend on attendants to lift their heads.
+
+A CARETAKER kneels beside the child with mismatched limbs. She supports his back while he drinks.
+
+Enki reaches for the recording tablet beside the bed.
+
+ENKI
+The lower-body formula was changed after this birth. The surviving tissue can tell us why the nerves failed.
+
+NINMAH
+Ask for a sample without making him work for your answer.
+
+Enki sets down the instrument.
+
+A second child begins to choke. The caretaker turns him, but his breathing remains obstructed.
+
+Ninmah takes over. Enki holds the airway open while she clears it. The child coughs and breathes.
+
+For several breaths, no one speaks.
+
+ENKI
+We need a permanent ward.
+
+NINMAH
+This is the permanent ward.
+
+ENKI
+I mean staff. Food. Space away from the procedure rooms.
+
+NINMAH
+You mean after the next successful model, when the council sees a reason to keep the others alive.
+
+Enki looks at the child whose breathing he has just restored.
+
+ENKI
+No. Before the next attempt.
+
+He opens the works allocation tablet and moves a line of grain from the laboratory to the care ward.
+
+Ninmah watches the figure change.
+
+NINMAH
+And when Enlil asks why your creation budget feeds beings who will never mine?
+
+ENKI
+Tell him they are evidence.
+
+The caretaker looks at Enki with open dislike.
+
+Enki corrects himself.
+
+ENKI (CONT'D)
+Tell him they are our responsibility. The evidence is for us.
+
+Ninmah gives the recording tablet back to him.
+
+NINMAH
+Then write the first rule. No being created here is discarded because a later model performs better.
+
+Enki writes it.
+
+NINMAH (CONT'D)
+Second rule. Suffering is not a measurement we are entitled to collect without end.
+
+He writes that too.
+
+The child with mismatched limbs finishes the water. The caretaker asks Ninmah rather than Enki whether he may have more.
+
+Ninmah gives the cup to Enki.
+
+He holds it while the child drinks again.
+
 INT. HOUSE OF LIFE - PROCEDURE ROOM - DAY
 
 A crystal vessel rests beneath a bright surgical lamp. Ninmah places an Earth ovum inside while Ningishzidda adds measured Anunnaki essence.
@@ -320,15 +394,50 @@ Enki and Ningishzidda embrace. Ninmah lets the child suckle.
 
 TIME CUT:
 
-Adamu as a child sits before three objects: a stone, a reed, and a stylus.
+The clay-vessel child sits before three objects: a stone, a reed, and a stylus.
 
 He chooses the reed and pushes it into soft clay. The mark is an accident.
 
 Enki repeats the action, demonstrating a sign.
 
-Adamu watches, then grunts and drops the reed.
+The child watches, then grunts and drops the reed.
 
-The joy leaves the room.
+Enki sits back. Ningishzidda writes "no speech" and underlines it.
+
+The clay-vessel child gets down from the testing mat and carries the reed into the adjoining care ward.
+
+Enki follows, ready to retrieve it.
+
+The child stops beside the being with mismatched limbs. He pushes the reed across the floor, then waits.
+
+The being cannot reach it.
+
+The child looks back at the attendants. When none moves, he crawls forward and places the reed inside the being's limited reach.
+
+The being taps it once against the floor.
+
+The child answers with a delighted grunt.
+
+Ninmah stands beside Enki.
+
+NINMAH
+Record that too.
+
+ENKI
+No command was understood.
+
+NINMAH
+No command was given. He noticed need without being taught the word for it.
+
+Enki watches the two children repeat the tapping.
+
+ENKI
+That does not put a tool in his hand.
+
+NINMAH
+It puts another being in his care.
+
+Enki turns back toward the procedure room, dissatisfied with the result and unable to dismiss it.
 
 INT. HOUSE OF LIFE - NIGHT
 
@@ -405,6 +514,60 @@ ENKI
 Adamu will not enter the mines. His essence will serve as the mold. He stays here.
 
 Ninmah nods without looking away from the child.
+
+INT. HOUSE OF LIFE - TEACHING COURT - TIME CUT - DAY
+
+Adamu is older. He sits beside a shallow channel while Enki demonstrates how a gate regulates water.
+
+ENKI
+Open for the field. Close for the flood.
+
+Enki opens and closes the gate. Adamu watches the floating carp below.
+
+ENKI (CONT'D)
+The field. The flood.
+
+Adamu puts his hand into the water. A carp nibbles his finger. He pulls back and laughs.
+
+Enki closes the gate again.
+
+ENKI
+Attend to the tool.
+
+Adamu picks up the handle. He opens the gate, but leaves it open while he watches the fish move through.
+
+Ennugi arrives with a mine harness over one shoulder.
+
+ENNUGI
+When can he wear this?
+
+Ninmah takes the harness and hangs it out of reach.
+
+NINMAH
+Never.
+
+ENNUGI
+Then the miners have exchanged one disappointment for another.
+
+ENKI
+Adamu supplies the model. Others will carry the harness.
+
+Ennugi looks at Adamu, who has begun splashing deliberately to attract the carp.
+
+ENNUGI
+Does he understand that?
+
+Adamu lifts a dripping handful of water toward Ennugi.
+
+ENNUGI (CONT'D)
+What is he doing?
+
+NINMAH
+Offering you the part of the lesson his father did not give him.
+
+Ennugi accepts the water in his palm. Adamu closes the gate when the last carp has passed.
+
+Enki notices that the lesson has been completed without him.
 
 INT. HOUSE OF LIFE - RECOVERY ROOM - DAY
 
@@ -522,9 +685,9 @@ Enki reaches toward Ti-Amat. Ninki lets him take the child's other hand, but kee
 
 INT. EDIN - ENCLOSURE - DAY
 
-Adamu, now grown, stands beneath a fruit tree. He has Ti-Amat's age and physical maturity but no shared childhood with her.
+Adamu, now grown, stands beneath a fruit tree. When the gate opens, he grips the old reed with both hands.
 
-An attendant opens the gate. Ti-Amat enters.
+Ti-Amat enters.
 
 They stop several paces apart.
 
@@ -550,7 +713,35 @@ Yes.
 ENLIL
 Then let them begin.
 
-Adamu and Ti-Amat pull the branch together. It snaps free.
+An attendant sets two work wraps and a carrying yoke inside the gate.
+
+Adamu reaches for the yoke. Ti-Amat puts her hand over it before he lifts.
+
+TI-AMAT
+One carries?
+
+ENLIL
+The work is divided between you.
+
+TI-AMAT
+And if one is tired?
+
+Enlil looks to Enki for the answer.
+
+ENKI
+The other decides whether to continue.
+
+TI-AMAT
+No. Tired one decides.
+
+Enlil considers the production schedule in his hand.
+
+ENLIL
+The tired one decides.
+
+Ti-Amat lifts one end of the yoke. Adamu takes the other.
+
+They pull the branch together. It snaps free.
 
 They laugh.
 
