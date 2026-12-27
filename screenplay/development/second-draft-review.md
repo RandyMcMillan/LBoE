@@ -8,10 +8,10 @@ The assembled second draft is the current canonical screenplay text. The sequenc
 
 ## Measured results
 
-- Length: 24,286 English words, counted as whitespace-delimited tokens.
+- Length: 24,285 English words, counted as whitespace-delimited tokens.
 - Formatted length: 110 US Letter pages using Courier New 12 point, standard screenplay margins, dialogue indentation, and sequence page breaks.
 - Structure: 8 sequences, 151 INT./EXT. scene headings, one FADE IN, and one FADE OUT.
-- Expansion from first draft: 7,402 words and 31 pages.
+- Expansion from first draft: 7,401 words and 31 pages.
 - Language: English throughout; no non-ASCII letters detected.
 - Format scan: no Markdown headings, bold markup, backticks, citations, or tool artifacts in the screenplay body.
 - Vocabulary scan: no flagged English high-signal terms or known citation artifacts.
