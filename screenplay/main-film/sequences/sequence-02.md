@@ -367,6 +367,210 @@ To discover which territory contains my kingdom.
 
 He leaves. Enlil begins issuing orders before the door closes.
 
+EXT. ERIDU - LANDING FIELD - NEXT DAWN
+
+Anu's chariot descends through dust. The king emerges with judges, guards, and no festival canopy.
+
+Alalu waits in the patched royal mantle. Ea stands to one side with the sealed archive case still in his possession.
+
+ALALU
+You came to see whether your word could survive Earth.
+
+ANU
+I came to see the gold works.
+
+ALALU
+They are here. So is the condition.
+
+Anu looks at Enki and Enlil.
+
+ANU
+The condition was a second contest after Nibiru tested the gold.
+
+ALALU
+Nibiru has tested it. Your ships already carry more.
+
+ENKI
+A test chamber is not a healed atmosphere.
+
+ALALU
+Then let the healing decide afterward. Let today settle who has the right to command the labor.
+
+Enlil steps between them.
+
+ENLIL
+A second defeat will not make your claim weaker. It will make your followers desperate.
+
+ALALU
+They are already desperate. Give them the dignity of a witnessed end.
+
+Anu removes his outer garment.
+
+ENKI
+Father. The mission needs no king's injury.
+
+ANU
+The mission has inherited too many unanswered contests.
+
+He looks at Alalu.
+
+ANU (CONT'D)
+No weapons. No attendants. The assembly witnesses.
+
+EXT. ERIDU - PUBLIC COURT - DAY
+
+A circle forms. The Fifty stand among new arrivals and Eridu's workers.
+
+Anu and Alalu grapple.
+
+Alalu drives forward first. Anu yields a step, catches his balance against a supply cart, and turns Alalu onto his shoulder.
+
+Alalu rises with blood at his mouth.
+
+ANU
+It is decided.
+
+ALALU
+My line is not decided.
+
+He attacks again. Anu brings him down and places a foot against his chest.
+
+Alalu's hand claws at Anu's lower garment. He lunges with his teeth.
+
+Anu cries out and falls back. Blood runs down one thigh.
+
+Guards drag Alalu away. Alalu spits blood onto the dust.
+
+Anu remains upright only by holding the cart.
+
+Enki reaches him. Anu pushes his hand away.
+
+ANU
+Let them see me stand.
+
+Alalu watches the blood with the first fear he has shown since the contest began.
+
+INT. ERIDU - JUDGMENT CHAMBER - DAY
+
+Alalu sits bound before the Seven Who Judge. Anu rests on a raised couch, his wound packed and covered.
+
+ENLIL
+The combat was witnessed. The attack afterward was admitted.
+
+ALALGAR
+Death.
+
+ABGAL
+Death.
+
+NUNGAL
+Death.
+
+Anzu stands apart from the judges.
+
+ANZU
+Imprisonment on Earth. For the remainder of his life.
+
+ENKI
+There may be no remainder long enough to measure. What he swallowed will poison him.
+
+Alalu looks at Enki, not with gratitude but with the exhaustion of someone already sentenced by his body.
+
+Anu studies each judge.
+
+ANU
+Neither Earth nor Nibiru will keep him. There is a world between them where Ea once found water.
+
+He orders a map of Lahmu displayed.
+
+ANU (CONT'D)
+Let him live in exile there until his last day. Let no crown attend him.
+
+ENLIL
+A living exile can become another signal.
+
+ANU
+Then send no Speaker with him.
+
+Anzu steps forward.
+
+ANZU
+I will take him down.
+
+ANU
+And return on the next circuit.
+
+ANZU
+No. I will stay until he dies. Someone who remembers Nibiru should close his eyes.
+
+ALALU
+You want a hero's song.
+
+ANZU
+I want no one to say you died alone because you were no longer useful.
+
+For the first time, Alalu cannot fashion an answer.
+
+Anu raises a hand to Anzu.
+
+ANU
+If the next ship finds you alive, you will command the way station. That is the honor I can offer.
+
+Anzu bows.
+
+EXT. LAHMU - LAKESIDE - DAY
+
+The sky chamber settles beside the lake where Ea once replenished his water.
+
+Anzu unloads food, tools, and two Fish suits. Alalu stands watching the chariot remain in orbit.
+
+Enki has accompanied the descent as far as the chamber threshold.
+
+ALALU
+Did Damkina read the archive?
+
+ENKI
+No.
+
+ALALU
+Then she is still free of it.
+
+ENKI
+She asked what you left in your family rooms.
+
+Alalu looks across the water.
+
+ALALU
+Tell her I left the proof of my ancestry. Tell her I did not take it because I finally understood it was not mine.
+
+ENKI
+I will tell her what you say.
+
+ALALU
+No. Tell her what you find.
+
+Enki steps back into the chariot's lifting field.
+
+Alalu calls once more.
+
+ALALU (CONT'D)
+Nudimmud.
+
+Enki turns.
+
+ALALU (CONT'D)
+Do not let them make a king of this place because it gives you gold.
+
+Enki looks toward the lake.
+
+ENKI
+They have already named me Earth's Master.
+
+ALALU
+Names are how they begin.
+
+The sky chamber closes. Anzu remains beside Alalu as the chariot rises.
+
 EXT. ABZU - MINING REGION - DAY
 
 New shafts cut into the earth. Cages descend on chains. Workers emerge with ore on their backs and dust embedded in their skin.
