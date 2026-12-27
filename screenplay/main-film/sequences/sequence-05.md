@@ -205,7 +205,7 @@ Anu returns. Adapa remains beside the untouched bread.
 ANU
 You will return to Earth. Your children will sow and shepherd there.
 
-Adapa bows, relieved and disappointed together.
+Adapa bows. He looks once toward the bread before straightening.
 
 ANU (CONT'D)
 Ningishzidda returns with you. Dumuzi stays until the ewes are ready.
@@ -486,6 +486,256 @@ That is a long promise.
 
 BATANASH
 It is mine, not his father's.
+
+INT. SHURUPPAK - NINMAH'S SCHOOLROOM - DAY
+
+ZIUSUDRA, now a child, sits with Adapa's early tablets before him. Ninmah watches from a healing bench.
+
+Enki points to a column of grain measures.
+
+ENKI
+Read the total.
+
+ZIUSUDRA
+Forty baskets for thirty households.
+
+ENKI
+And the remainder?
+
+ZIUSUDRA
+No remainder.
+
+ENKI
+Correct.
+
+Ziusudra turns the tablet over. On the reverse are the household names.
+
+ZIUSUDRA
+This house has six people. This one has two. Each receives the same.
+
+ENKI
+The measure is one basket per household.
+
+ZIUSUDRA
+Then the small house eats and the large house does not.
+
+Ninmah hides no approval. Enki takes the tablet and examines the names.
+
+ENKI
+What would you change?
+
+ZIUSUDRA
+Count mouths.
+
+ENKI
+The granary counts baskets.
+
+ZIUSUDRA
+Teach it to count both.
+
+Enki gives the tablet back.
+
+ENKI
+Write the second column.
+
+Batanash enters with Lu-Mach. Lu-Mach carries a workmaster's staff and looks tired.
+
+LU-MACH
+He has timber practice.
+
+ENKI
+He can finish this first.
+
+LU-MACH
+A crooked beam cannot be corrected by knowing the ration list.
+
+ZIUSUDRA
+A full crew can carry a straighter beam than a hungry one.
+
+Lu-Mach looks at Enki.
+
+LU-MACH
+You taught him that?
+
+ENKI
+He is reading the tablet.
+
+Batanash removes the tablet from between them.
+
+BATANASH
+Both lessons end when the sun reaches the roof beam. After that he belongs to his family.
+
+Enki nods. Ziusudra leaves with Lu-Mach, carrying the tablet until Batanash takes it again.
+
+EXT. SHURUPPAK - TIMBER YARD - LATER
+
+Lu-Mach sets a beam across two supports. Ziusudra sights along its edge.
+
+LU-MACH
+What do you see?
+
+ZIUSUDRA
+It bends.
+
+LU-MACH
+Where?
+
+Ziusudra points. Lu-Mach turns the beam and sets it again.
+
+LU-MACH (CONT'D)
+A record tells you what was measured. Your eyes tell you whether to believe it.
+
+ZIUSUDRA
+And if they disagree?
+
+LU-MACH
+Measure again before you make the crew lift it.
+
+Ziusudra adjusts one support. The beam settles level.
+
+Lu-Mach lets him call the lift. The crew raises it without a second correction.
+
+INT. SHURUPPAK - HEALING COURT - DAY
+
+Years later, fever moves through the workers' quarter.
+
+Ziusudra, now a young man, carries a child into Ninmah's court. Batanash follows with water.
+
+Ninmah examines the child's throat and eyes.
+
+NINMAH
+Separate the sleeping mats. Boil the drinking water. Those who recover care for the next sick.
+
+ZIUSUDRA
+How long?
+
+NINMAH
+Until no new fever begins.
+
+An Anunnaki OFFICER blocks the medical supplies.
+
+OFFICER
+Enlil forbids new instruction for Earthlings.
+
+NINMAH
+I am treating an infection, not teaching a craft.
+
+OFFICER
+The instruction is the craft.
+
+Ninmah takes the supply box from his hands.
+
+NINMAH
+Then record that I disobeyed him. Do not record that the child died while you argued.
+
+The Officer does not stop her.
+
+Enki stands at the gate. He has heard the decree and Ninmah's answer.
+
+ZIUSUDRA
+Will you tell Enlil?
+
+ENKI
+Yes.
+
+The Officer looks relieved. Ziusudra does not.
+
+ENKI (CONT'D)
+I will tell him the fever reached the storehouse crew and the food shipment stopped. Then I will ask whether he prefers the fever to continue.
+
+Ziusudra studies the choice of words.
+
+ZIUSUDRA
+You ask what the mission loses.
+
+ENKI
+That is the argument he must answer.
+
+ZIUSUDRA
+And after he answers, who asks what the child loses?
+
+Enki looks at Ninmah's patients.
+
+ENKI
+You do.
+
+Ziusudra accepts that duty without thanking him.
+
+EXT. SHURUPPAK - ZIUSUDRA AND EMZARA'S HOUSE - NIGHT
+
+Ziusudra sits beside EMZARA as their first child sleeps. Two unfinished tablets lie between them: one for grain, one for names.
+
+EMZARA
+You have written the same household twice.
+
+Ziusudra checks. He has.
+
+ZIUSUDRA
+I was counting the child before she was born.
+
+EMZARA
+And now?
+
+He adds the birth mark.
+
+ZIUSUDRA
+Now she changes the total.
+
+EMZARA
+She will change more than that.
+
+Outside, Lu-Mach's work bell calls the next crew.
+
+Ziusudra does not rise.
+
+EMZARA (CONT'D)
+Your father expects you.
+
+Ziusudra looks at her.
+
+ZIUSUDRA
+Lu-Mach expects me.
+
+Emzara accepts the distinction without asking for another.
+
+He goes to the door, then returns and covers their daughter before leaving.
+
+INT. SHURUPPAK - GRANARY - DAY
+
+Lu-Mach, now workmaster, reads Enlil's new ration order to a gathering of human crew leaders.
+
+LU-MACH
+The quota remains. Rations are reduced until the stores recover.
+
+ZIUSUDRA
+The stores do not recover if the crews collapse.
+
+LU-MACH
+The order is not mine.
+
+ZIUSUDRA
+The work is.
+
+Lu-Mach holds out the staff of office.
+
+LU-MACH
+Then carry it.
+
+Ziusudra does not take the staff.
+
+ZIUSUDRA
+I will speak to Enki. If he refuses, I will speak to the crews.
+
+LU-MACH
+And if they refuse the work?
+
+ZIUSUDRA
+Then you will have an order no one can lift.
+
+The crew leaders wait for Lu-Mach's response. He lowers the staff.
+
+LU-MACH
+Speak first. Then I will decide whether the bell rings.
 
 EXT. SHURUPPAK - WATER DISTRIBUTION COURT - DAY
 
