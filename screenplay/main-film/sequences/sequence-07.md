@@ -257,6 +257,83 @@ Each night, Ziusudra compares the work with the lapis tablet.
 
 Each morning, more townspeople bring food for the departure they believe will save them.
 
+EXT. SHURUPPAK - TEST BASIN - DAY THREE
+
+A half-size hull floats in an irrigation basin. Shem and Ham stand on opposite sides while a crew watches.
+
+ZIUSUDRA
+Turn it.
+
+They release a water gate. The current catches the model and rolls it onto its side.
+
+The model stays there.
+
+Water enters through a seam. It sinks.
+
+The crew's confidence sinks with it.
+
+HAM
+The pitch is too thin.
+
+SHEM
+The roof is too heavy.
+
+EMZARA
+The stores are too high.
+
+She points to the pebbles packed along the model's upper ledge.
+
+A young BOATWRIGHT dives in and brings up the hull.
+
+BOATWRIGHT
+The seam opened where two planks change direction. More pitch will not teach the wood to bend.
+
+Ziusudra examines the joint.
+
+ZIUSUDRA
+Can we bind it?
+
+BOATWRIGHT
+Binding splits the plank.
+
+Emzara presses a strip of oiled hide against the outside seam. Shem covers it with a second thin plank. Ham fastens the sandwich with wooden pegs.
+
+ZIUSUDRA
+Move the stones below the sleeping floor.
+
+HAM
+Then people sleep on ballast.
+
+EMZARA
+They sleep above it.
+
+The crew redistributes the pebbles and resets the model.
+
+ZIUSUDRA
+Again.
+
+The current turns the model over. For a moment the sealed roof remains beneath the water.
+
+Then the hull completes its turn and rises.
+
+No water appears inside.
+
+The crew cheers. Ziusudra does not.
+
+ZIUSUDRA
+That was one basin.
+
+BOATWRIGHT
+It is one answer.
+
+ZIUSUDRA
+Build three more seams the same way. We test until they fail.
+
+Emzara marks the successful joint on the lapis tablet's edge.
+
+EMZARA
+And record who made it.
+
 EXT. SHURUPPAK - VESSEL YARD - DAY FIVE
 
 The completed hull rests beside the river. It is wider than any local boat and sealed like a container.
@@ -466,6 +543,60 @@ Yes.
 
 The Elder leaves with six names and no blessing for the task.
 
+EXT. SHURUPPAK - BOARDING LINE - LATER
+
+The line has become harder to manage. Some carry tools. Some carry heirlooms. Some carry only children.
+
+A MERCHANT places a gold ornament in Ziusudra's hand.
+
+MERCHANT
+My house gave three days of timber. This covers the rest.
+
+Ziusudra returns it.
+
+ZIUSUDRA
+Timber was already counted.
+
+MERCHANT
+You take payment from the poor and refuse it from me?
+
+ZIUSUDRA
+I took food because they need places more than I need wealth.
+
+The Merchant points to a craftsman already aboard.
+
+MERCHANT
+He brings no more than I do.
+
+Emzara joins them.
+
+EMZARA
+He can repair the hatch after the water comes. Can you?
+
+MERCHANT
+I can buy someone who can.
+
+EMZARA
+Then buy them before the launch field closes. They may need the gold more than we need another passenger.
+
+The Merchant lowers the ornament.
+
+A woman behind him asks whether a place can be purchased with it. Emzara shakes her head.
+
+EMZARA (CONT'D)
+Not because gold is evil. Because once we accept the first price, every remaining place belongs to the richest person still standing.
+
+Ziusudra looks at the boarding list.
+
+ZIUSUDRA
+Post the measures. Air, water, weight. Anyone who challenges a name must answer those limits, not our bloodline.
+
+EMZARA
+They will hate the measures.
+
+ZIUSUDRA
+Then they can challenge them without calling us gods.
+
 INT. ZIUSUDRA'S VESSEL - NIGHT
 
 Passengers settle into marked places. Ninagal checks the cedar box, water jars, and hatch seals.
@@ -512,6 +643,37 @@ UTU (CONT'D)
 Depart!
 
 Enlil enters his craft.
+
+INT. ABZU - HOUSE OF LIFE - BEFORE DAWN
+
+The care-ward alarm repeats through the empty laboratory.
+
+The Caretaker straps the child with mismatched limbs to a carrying frame. Other attendants load the weakest patients onto reed sleds.
+
+An ASSISTANT looks toward the procedure cabinets.
+
+ASSISTANT
+The formulas.
+
+CARETAKER
+The records are already at Sippar.
+
+ASSISTANT
+The specimens.
+
+The Caretaker opens the wild-being cages instead.
+
+CARETAKER
+Those are not specimens.
+
+The wild beings flee into the trees. The care workers move in the opposite direction, toward the high path.
+
+One child asks whether Enki is coming.
+
+The Caretaker answers without stopping.
+
+CARETAKER
+We are not waiting to find out.
 
 EXT. SHURUPPAK - DAWN
 
@@ -584,6 +746,31 @@ Ninmah grips the frame. Inanna weeps beside her.
 Enlil watches without moving.
 
 Enki looks for the tiny marker of Shuruppak until cloud and water erase it.
+
+Ninki opens the record bundle beside the wall. The birth mothers' names and the care-ward rule lie beneath her hand.
+
+NINMAH
+Read it.
+
+Enki takes the tablet.
+
+ENKI
+No being created here is discarded because a later model performs better.
+
+Ninmah waits for him to continue.
+
+He cannot.
+
+Ninki reads the next line.
+
+NINKI
+Suffering is not a measurement we are entitled to collect without end.
+
+Enlil turns from the observation port.
+
+Around the cabin, Anunnaki share warm water and the last travel bread. Their voices have stopped.
+
+Enlil takes a water vessel and carries it himself to a young crew member at the back.
 
 INT. VESSEL - SUBMERGED
 
