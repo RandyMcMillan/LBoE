@@ -329,7 +329,9 @@ A marriage arranged to hold two claims together does not make you neutral.
 EA
 No. It makes both claims my family.
 
-That lands. Ea turns to the full assembly.
+Enlil's mouth tightens. Around the benches, even the princes who laughed become attentive.
+
+Ea turns to the full assembly.
 
 EA (CONT'D)
 Send me to verify the gold. If the readings are false, nothing has been surrendered. If they are true, I will establish extraction and send the first shipment.
@@ -358,6 +360,131 @@ ANU
 Until then, Alalu may keep a crown on Earth. Ea commands the mission.
 
 Enlil bows because the king has spoken. Ea bows because his father has.
+
+INT. ANU'S PRIVATE CHAMBER - LATER
+
+Anu removes the royal diadem and places it beside a bowl of dust-colored water.
+
+Enlil remains standing.
+
+ANU
+You objected after the word was given.
+
+ENLIL
+You left me no lawful objection before it.
+
+ANU
+You had the same assembly as your brother.
+
+ENLIL
+He is your firstborn by one measure. I am your heir by another. Every decision between us becomes a genealogy lesson.
+
+Anu turns the diadem so its central stone faces Enlil.
+
+ANU
+Is that what you believe the mission is?
+
+ENLIL
+No. The mission is gold. That is why I do not want it entrusted to a man who thinks every obstacle is an invitation to invent a new rule.
+
+ANU
+He built a way through the Bracelet without another weapon strike.
+
+ENLIL
+He has not done it yet.
+
+ANU
+No. But you have already measured what happens to your authority if he succeeds.
+
+Enlil picks up the bowl. The water has begun to settle, leaving a dark line around its rim.
+
+ENLIL
+And if he fails?
+
+ANU
+Then you will return to this room and tell me how to preserve fifty names.
+
+INT. EA AND DAMKINA'S HOUSE - NIGHT
+
+A travel chest lies open. Ea removes formal garments and packs tools in their place.
+
+MARDUK, still young, watches from the doorway. He has his father's intense stillness and none of his patience.
+
+MARDUK
+How long is one circuit?
+
+EA
+Longer than you want it to be.
+
+MARDUK
+You did not ask how long I want.
+
+Ea places a water tester into the chest.
+
+EA
+I know.
+
+MARDUK
+If Alalu found the gold, why do you need to go? Let him send it.
+
+EA
+A result no one can repeat is a story. I am going to repeat it.
+
+MARDUK
+And if he makes you choose between his house and Anu's?
+
+Damkina enters carrying folded work cloth. She hears the question.
+
+DAMKINA
+He has lived between those houses since before you were born.
+
+MARDUK
+That is not an answer.
+
+DAMKINA
+It is the answer your father was given.
+
+Ea closes the chest.
+
+EA
+While I am away, learn the names of the people who maintain the waterworks. Not only their offices.
+
+MARDUK
+So I can replace them?
+
+EA
+So you can tell when they are too tired to obey you.
+
+Marduk looks at the tools rather than the formal garments.
+
+MARDUK
+Bring me a stone from Earth.
+
+EA
+Why?
+
+MARDUK
+Something no one on Nibiru has already named.
+
+Ea gives him a small core sample from the test chamber floor.
+
+EA
+This is Nibiru. Learn what it is before you ask for another world.
+
+Marduk takes it, unsatisfied but attentive.
+
+Damkina waits until he leaves.
+
+DAMKINA
+You make him a promise every time you refuse to answer.
+
+EA
+What did I promise this time?
+
+DAMKINA
+That there will be a world worth bringing back to him.
+
+Ea has no way to measure that.
 
 INT. PLACE OF THE CELESTIAL CHARIOTS - ASSEMBLY BAY - NIGHT
 
