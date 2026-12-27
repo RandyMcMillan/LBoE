@@ -111,7 +111,7 @@ Mud, wreckage, unfamiliar silence, and the first exposed vegetation. Function: s
 - Ea's marriage to Damkina is established before he volunteers as envoy.
 - Alalu's successful Bracelet crossing depends on data from the fleet lost during his reign.
 - Ea's preference for verification over force is established before the Earth mission.
-- Anu's sealed archive contains the disputed succession material; it does not instruct Ea to create humanity.
+- Anu's sealed archive contains both genealogies, the undecided exercise record, and the accession terms. The archive case bears the seal used during Alalu's reign; Anu adds a new royal seal, and Damkina holds a duplicate opening register. The Tiamat copy travels with Alalu. The archive does not instruct Ea to create humanity.
 - Enlil's concern about the armed chariot is based on a real security failure under Alalu.
 - Watching the prequel adds irony to Alalu's gold discovery but is unnecessary for understanding the main film.
 
