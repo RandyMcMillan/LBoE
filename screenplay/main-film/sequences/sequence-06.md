@@ -96,6 +96,67 @@ And their children?
 
 Galzu's silence answers.
 
+EXT. SIPPAR - FAMILY MUSTER COURT - DAY
+
+Marduk reads the command with Sarpanit beside him. Around them, Igigi families separate into groups: those departing alone, those staying, and those still unable to choose.
+
+MARDUK
+Anu makes an exception for no Earthling.
+
+SARPANIT
+He made an exception for the gold.
+
+MARDUK
+The gold keeps Nibiru alive.
+
+SARPANIT
+And what keeps Earth alive while he saves it?
+
+Marduk has no answer that does not sound like his father's.
+
+An IGIGI PILOT approaches with an Earthling wife and two children.
+
+IGIGI PILOT
+My ship has places for crew. Not for families.
+
+EARTHLING WIFE
+Then your place is here.
+
+IGIGI PILOT
+Nibiru was my home before you.
+
+EARTHLING WIFE
+It can be again. You will not hear me ask you to forget it. But I will not spend our children begging for a seat.
+
+The Pilot removes his flight insignia. He gives it to her.
+
+IGIGI PILOT
+If I stay, you keep nothing of my rank.
+
+EARTHLING WIFE
+I keep you.
+
+He joins Marduk's highland group.
+
+Sarpanit watches the choice and turns to Marduk.
+
+SARPANIT
+Do not stay because I am your proof against Anu.
+
+MARDUK
+I stay because you are my household.
+
+SARPANIT
+And the Igigi?
+
+MARDUK
+They are my responsibility.
+
+SARPANIT
+Then tell them which highlands. A promise without water is another ship that does not come.
+
+Marduk opens a map and begins marking springs.
+
 INT. SIPPAR - CELESTIAL OPERATIONS ROOM - DAY
 
 A model of the Whiteland fills the table. Nergal and Ereshkigal report from the south while Ninurta reports quakes from beyond the ocean.
@@ -173,6 +234,92 @@ You may stay with her. You may not take her to Nibiru.
 The young Anunnaki looks at the waiting ship, then steps down. Together they join Marduk's group bound for the highlands.
 
 Enlil watches them go, then orders the empty places filled by crew.
+
+EXT. SHURUPPAK - CITY WATCH PLATFORM - DAY
+
+Ziusudra and the city Elder watch another column of Anunnaki pass without stopping.
+
+Below, Earthling workers wait beside tools that no longer have assigned tasks.
+
+ELDER
+The mines close. The smelter cools. The granary moves north. They are leaving the Land.
+
+ZIUSUDRA
+Why leave the water stations?
+
+ELDER
+Perhaps the water stations are no longer worth defending.
+
+Ziusudra looks toward the marsh. Birds lift in groups and do not settle again.
+
+ZIUSUDRA
+Ask the ration officer for the next month's figures.
+
+ELDER
+He has gone.
+
+ZIUSUDRA
+Then ask the guards.
+
+The Elder descends.
+
+Ziusudra opens a tablet and writes three observations: mines stopped, families separated, launches continuous.
+
+He adds a fourth: no answer given to Earthlings.
+
+Emzara arrives with their youngest son.
+
+EMZARA
+The children say the ships are going to eat the Sun.
+
+ZIUSUDRA
+Who told them that?
+
+EMZARA
+No one. They are trying to make a story large enough for what they see.
+
+Ziusudra shows her the observations.
+
+EMZARA
+Will Enki answer?
+
+ZIUSUDRA
+He will measure the answer against something else.
+
+EMZARA
+Then do not ask him alone.
+
+EXT. SHURUPPAK - GUARDED WATER GATE - DAY
+
+Ziusudra and the Elder stand with Emzara and several household leaders.
+
+An Anunnaki GUARD remains on the inner side of the new barrier.
+
+GUARD
+No assembly is authorized.
+
+ZIUSUDRA
+We are not assembling. We are asking whether to plant next season.
+
+GUARD
+No planting order has been issued.
+
+ELDER
+Because the season will not come?
+
+The Guard looks toward the launch smoke.
+
+GUARD
+Because no order has been issued.
+
+Emzara points to the sealed seed boxes being carried away.
+
+EMZARA
+Then why does seed leave while people remain?
+
+The Guard has no permitted answer.
+
+Ziusudra writes her question beneath the others.
 
 INT. NIBRU-KI - COUNCIL CHAMBER - NIGHT
 
@@ -329,6 +476,64 @@ Enki looks back toward the council chamber.
 ENKI
 Then help your household reach safety. Do not make them wait for me to become brave.
 
+INT. NIBRU-KI - ENLIL'S COMMAND ROOM - NIGHT
+
+Enlil removes the oath tablet from its frame. Ninmah enters without waiting for a summons.
+
+NINMAH
+You made the birth mothers swear to abandon their own births.
+
+ENLIL
+I made the leaders swear to preserve the evacuation.
+
+NINMAH
+You used the same oath for both.
+
+Enlil places the tablet beside a list of ships.
+
+ENLIL
+One open warning becomes a crowd at Sippar. One crowd blocks the launch field. One blocked field leaves everyone beneath the wave.
+
+NINMAH
+So you chose the deaths you could administer.
+
+Enlil accepts the wording.
+
+ENLIL
+I chose the lives that could still be lifted.
+
+NINMAH
+Do not ask me to praise you for the arithmetic.
+
+ENLIL
+I ask you to remain alive long enough to heal whoever survives.
+
+Ninmah looks at the ship list.
+
+NINMAH
+And if the healing requires me to disobey you again?
+
+ENLIL
+Then I will hear the fever argument from you before I hear it from the dead.
+
+She turns to go.
+
+ENLIL (CONT'D)
+Ninmah.
+
+She stops.
+
+ENLIL (CONT'D)
+If a vessel of theirs survives, I will not destroy it.
+
+NINMAH
+You have just sworn that no vessel will be prepared.
+
+ENLIL
+I swore to let the Deluge happen. I did not swear to reject what remains.
+
+Ninmah leaves without giving him absolution.
+
 INT. ABZU - HOUSE OF LIFE - DAY
 
 Ninmah unlocks the seed vaults. Enki and Ningishzidda prepare collection vessels.
@@ -349,6 +554,51 @@ NINMAH
 Are these forbidden too?
 
 Enki closes the drawer.
+
+Ninmah opens it again.
+
+She removes Adamu and Ti-Amat's original tablets, then the names of the seven birth mothers, then the care-ward records.
+
+ENKI
+Those are not essences.
+
+NINMAH
+No. They are proof that life was more than the seed.
+
+ENKI
+If no one remains, the names become another form of evidence against us.
+
+NINMAH
+Yes.
+
+She ties the tablets into a single bundle.
+
+NINMAH (CONT'D)
+You preserve the formula of every animal because a later womb might carry it. These children had names, illnesses, preferences, work, disputes. Preserve the account.
+
+ENKI
+And if Enlil asks why they travel with the records?
+
+NINMAH
+Tell him they are medical records.
+
+ENKI
+He will know they are more.
+
+NINMAH
+Then he will have learned to read what I mean.
+
+Enki takes the bundle and places it with the golden chests bound for Sippar.
+
+At the bottom of the bundle, Ninmah adds one more tablet: the care ward's first rule.
+
+Enki sees it.
+
+ENKI
+That rule was written after the first success.
+
+NINMAH
+It was written because of those who did not succeed. Let it outlast the success.
 
 INT. SIPPAR - RECORD VAULT - NIGHT
 
