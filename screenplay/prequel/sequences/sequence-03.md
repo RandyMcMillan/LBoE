@@ -342,6 +342,72 @@ The Steward records the limit.
 
 Anu accepts the order. It is a smaller authority than he requested and a larger one than Alalu intended to give when he entered the passage.
 
+INT. LAHAMA'S DWELLING - NIGHT
+
+Lahama packs Lahma's personal tablets into a plain chest. Anu enters without the royal cup.
+
+LAHAMA
+The successor-in-waiting visits the woman whose husband did not wait.
+
+ANU
+I came for the private grain ledger.
+
+LAHAMA
+You need the quantities or the confession?
+
+ANU
+Both, if they explain the empty stores.
+
+She gives him the ledger. He reads the evacuation plan and the reason Lahma delayed the fleet.
+
+ANU (CONT'D)
+He expected the Bracelet to fail.
+
+LAHAMA
+He expected every remedy to fail. His fear was reasonable. His secrecy made it useless.
+
+ANU
+Alalu acted on the same fear.
+
+LAHAMA
+And you will inherit both their methods if you mistake this for a lesson in courage.
+
+Anu closes the chest.
+
+ANU
+The council believes the settlement has prevented war.
+
+LAHAMA
+The settlement has given both claims a schedule. War can wait for a schedule.
+
+ANU
+What would you have me do?
+
+LAHAMA
+Publish the grain limits. Preserve the Alam record. Do not ask your cupbearer to prove loyalty by becoming invisible.
+
+ANU
+I am the cupbearer.
+
+LAHAMA
+Then begin by refusing to disappear.
+
+He places the private ledger into the chest.
+
+ANU
+Will you testify against Alalu when the tower finding is reopened?
+
+LAHAMA
+I will testify to what I heard. I will not make your succession cleaner by inventing what I saw.
+
+ANU
+That would still help me.
+
+LAHAMA
+Yes. Truth can help a claimant without belonging to him.
+
+Anu leaves with no promise from her and no reason to call her an enemy.
+
 INT. AGADE - MARRIAGE COURT - DAY
 
 Ea and Damkina stand before the two genealogies. The tablets have been placed on separate stands rather than joined into one display.
@@ -560,3 +626,5 @@ Ea works the controls, searching for a surviving channel.
 One light returns for a breath. It transmits an impact alarm and disappears.
 
 No boat answers the next call.
+
+END OF SEQUENCE 3

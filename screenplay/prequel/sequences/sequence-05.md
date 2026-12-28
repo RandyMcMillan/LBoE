@@ -466,6 +466,91 @@ Other observatories receive the same packet.
 
 On a public instrument wall, the palace's provisional-success statement appears beside Ea's unedited chart. Workers stop to compare them.
 
+INT. OBSERVATORY - INDEPENDENT CHAMBER - CONTINUOUS
+
+Scientists from three districts gather around the raw intervals. A SENIOR OBSERVER repeats the atmospheric calculation while the Young Scientist records each assumption.
+
+SENIOR OBSERVER
+If we accept the palace weighting, the gas increase resembles improvement for six measures.
+
+YOUNG SCIENTIST
+And without the weighting?
+
+SENIOR OBSERVER
+No improvement. The weighting is not identified in the royal report.
+
+A DISTRICT ENGINEER points to the well records.
+
+DISTRICT ENGINEER
+The same weighting hides the runoff if we apply it to water.
+
+SENIOR OBSERVER
+Then we publish both methods. We do not merely publish the conclusion that helps us.
+
+YOUNG SCIENTIST
+The palace will call the raw record a military disclosure.
+
+SENIOR OBSERVER
+The targets are already visible in the sky. The atmosphere belongs to everyone beneath it.
+
+They sign the independent statement. No claim of Anu's succession appears in it.
+
+EXT. NORTHERN GRANARY - LOADING COURT - DAY
+
+Damkina arrives with a household distribution cart. Anu is checking the published twelve-day reserve.
+
+ANU
+Your packets reached every station.
+
+DAMKINA
+You sound disappointed that no arrest followed.
+
+ANU
+I expected my father-in-law to notice before now.
+
+DAMKINA
+He noticed the scientific result. He has not yet decided which household to punish for it.
+
+Anu closes the grain ledger.
+
+ANU
+My coalition will claim you as evidence that Ea supports my challenge.
+
+DAMKINA
+There is no challenge yet.
+
+ANU
+There will be.
+
+DAMKINA
+Then hear this before your princes invent my part in it. I sent the records because they can be tested. I will not swear to your pure descent, your right to rule, or your innocence after you rule.
+
+ANU
+You make your support useless to me.
+
+DAMKINA
+My support was never yours. The data may be useful to you. That is different.
+
+A GRAIN OFFICER waits with a public decree for Anu to sign. It praises his future reign.
+
+Anu reads it and strikes out FUTURE REIGN.
+
+ANU
+Publish the grain quantities. No succession claim on a ration cart.
+
+Damkina sees the correction.
+
+DAMKINA
+That is the first thing you have done that my father should fear more than a challenge.
+
+ANU
+Why?
+
+DAMKINA
+Because it gives people a reason to trust you before they have to obey you.
+
+She leaves with the empty cases.
+
 INT. MILITARY OPERATIONS ROOM - DAY
 
 The second volcanic operation covers the tactical display. More mountains. More chariots. No independent observers.
@@ -527,3 +612,5 @@ On his independent receiver, the second strike's target lights appear one by one
 No launch command follows. The commanders are waiting for crews to accept the order.
 
 Ea copies the targets into the household distribution record. The regime can lock his door. It cannot call the next operation secret.
+
+END OF SEQUENCE 5
