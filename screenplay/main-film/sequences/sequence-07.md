@@ -36,7 +36,7 @@ Then let the wall tell me why the ships are leaving.
 
 Enki's answer comes after a pause.
 
-ENKI (CONT'D)
+ENKI
 Abandon the house. Build a vessel. Roof it completely. The Sun must not be seen from inside.
 
 Ziusudra sits to reach the tablet Enki slides beneath the reeds.
@@ -120,7 +120,7 @@ And yours is to save the people close enough to hear you.
 ENKI
 Mine is to begin before the ice falls.
 
-Ziusudra opens the tablet.
+Ziusudra opens the tablet. Moonlight catches the vessel's shape.
 
 ZIUSUDRA
 If I refuse?
@@ -270,7 +270,7 @@ The model stays there.
 
 Water enters through a seam. It sinks.
 
-The crew's confidence sinks with it.
+The crew stops talking.
 
 HAM
 The pitch is too thin.
@@ -543,6 +543,101 @@ Yes.
 
 The Elder leaves with six names and no blessing for the task.
 
+INT. SHURUPPAK - RECORD STOREHOUSE - NIGHT
+
+The Elder returns alone with a second tablet. It contains the names of every person who carried timber, pitch, food, or water to the vessel.
+
+He sets it beside Ziusudra's boarding list.
+
+ELDER
+The two lists are not the same.
+
+ZIUSUDRA
+No.
+
+ELDER
+You have places for builders. You have places for their children. You do not have places for the people who refused to believe in your departure.
+
+Ziusudra closes the door.
+
+ELDER (CONT'D)
+There was never an abundance promised to those who remain.
+
+Ziusudra does not answer.
+
+The Elder looks toward the launch lights on the northern horizon.
+
+ELDER (CONT'D)
+What comes from the south?
+
+ZIUSUDRA
+If I name it, the guards close the yard tonight.
+
+ELDER
+If you do not name it, I send my daughter aboard with the others and keep the city calm for you.
+
+Ziusudra places his hand on the complete list.
+
+ZIUSUDRA
+I am asking you to do that now.
+
+ELDER
+No. You asked me to choose quietly. That was before I understood the choice.
+
+Ziusudra pushes the tablet back toward him.
+
+ZIUSUDRA
+Take the names. Read them aloud when we are gone. Do not let anyone say only my household built the vessel.
+
+ELDER
+And when they ask why they were not warned?
+
+ZIUSUDRA
+Tell them Enki spoke to a wall.
+
+ELDER
+And you?
+
+ZIUSUDRA
+I listened.
+
+The Elder sits with the tablet on his knees.
+
+ELDER
+You could open the gates and let every family choose.
+
+ZIUSUDRA
+The vessel would not hold them. The ships would not take them. Enlil would stop the launch.
+
+ELDER
+Those are his reasons.
+
+Ziusudra accepts the resemblance without defense.
+
+The Elder tears a small blank strip from the tablet's edge and writes his own name on it.
+
+ELDER
+I will keep the yard open until the water comes. I will not call it faithful service.
+
+ZIUSUDRA
+What should I call it?
+
+ELDER
+My choice. Today it is the only thing your gods have not measured.
+
+He gives Ziusudra the strip.
+
+ZIUSUDRA
+There may be a place for you after all.
+
+ELDER
+There may be a riot if you give it to me now.
+
+He opens the door. Outside, builders continue loading supplies.
+
+ELDER (CONT'D)
+Go and survive without making a god of your shame. It is too small for the work ahead.
+
 EXT. SHURUPPAK - BOARDING LINE - LATER
 
 The line has become harder to manage. Some carry tools. Some carry heirlooms. Some carry only children.
@@ -689,7 +784,32 @@ Ziusudra looks toward the city. People are running from the river, then back tow
 NINAGAL (CONT'D)
 Now.
 
-Ziusudra and Ninagal pull the hatch down together. The locking bars slide into place.
+At the edge of the yard, the Woman who gave Emzara grain appears with her son. The boy carries the last roof peg in one hand and a small bundle in the other.
+
+Ziusudra holds the hatch open.
+
+NINAGAL
+They are not on the list.
+
+ZIUSUDRA
+Her son set the roof.
+
+NINAGAL
+The water is already in the lower channel.
+
+Emzara looks at the measures, then removes her own sleeping mat from beside the hatch.
+
+EMZARA
+Two children. No bundle.
+
+The Woman pushes her son aboard. She tries to give Emzara the bundle.
+
+EMZARA (CONT'D)
+Keep your food. Give us your names.
+
+The Woman gives them. Emzara writes both on the inside of the hatch.
+
+The last child climbs in. Ziusudra and Ninagal pull the hatch down together. The locking bars slide into place.
 
 INT. VESSEL - CONTINUOUS
 

@@ -532,7 +532,7 @@ You have just sworn that no vessel will be prepared.
 ENLIL
 I swore to let the Deluge happen. I did not swear to reject what remains.
 
-Ninmah leaves without giving him absolution.
+Ninmah leaves the oath tablet where it lies and walks out.
 
 INT. ABZU - HOUSE OF LIFE - DAY
 

@@ -441,7 +441,7 @@ Enki turns back toward the procedure room, dissatisfied with the result and unab
 
 INT. HOUSE OF LIFE - NIGHT
 
-Ninmah examines Adamu while he sleeps in a crib too small for his growing body.
+Ninmah examines the clay-vessel child while he sleeps in a crib too small for his growing body.
 
 ENKI
 Every ovum has returned to an Earth womb.
@@ -452,7 +452,7 @@ Yes.
 ENKI
 Perhaps the admixture is right and the remaining instruction comes from the womb.
 
-Ninmah covers Adamu.
+Ninmah covers the child.
 
 NINMAH
 You are asking for an Anunnaki birth mother.
