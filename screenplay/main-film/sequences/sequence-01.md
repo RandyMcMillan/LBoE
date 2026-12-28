@@ -598,7 +598,40 @@ Which takes precedence?
 ENLIL
 Return, and I will argue it with you.
 
-Ea boards.
+Before Ea boards, a HERO approaches with a child on his shoulders. The child carries a miniature Eagle helmet made from folded reed.
+
+HERO
+He thinks the journey is a festival.
+
+CHILD
+Will the Earth sky be red too?
+
+Ea kneels to the child's height.
+
+EA
+No. It will change more often than you expect.
+
+CHILD
+Will you change it back?
+
+Ea looks at the child's father.
+
+EA
+We will learn its colors before we decide.
+
+The child offers him the reed helmet.
+
+CHILD
+Then you need this.
+
+Ea puts the small helmet on. It fits badly over one ear. The heroes laugh, and the departure loses some of its fear.
+
+Ea returns the helmet.
+
+EA
+Keep it for my house at Eridu. I will need proof that you expected me.
+
+The child runs back to the crowd. Ea boards. Through the closing hatch, he watches the child wave the reed helmet above the crowd.
 
 INT. CELESTIAL CHARIOT - COMMAND CABIN - SPACE
 

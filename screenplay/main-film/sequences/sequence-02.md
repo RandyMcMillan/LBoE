@@ -571,6 +571,59 @@ Names are how they begin.
 
 The sky chamber closes. Anzu remains beside Alalu as the chariot rises.
 
+INT. ERIDU - ENKI'S HOUSE - MONTHS LATER
+
+Ninmah has returned from Lahmu. She sets a small stone from the lake shore on the table before Enki and Damkina.
+
+NINMAH
+Alalu is dead. His body lies in a cave above the lake.
+
+Damkina touches the stone.
+
+DAMKINA
+Was he alone?
+
+NINMAH
+Anzu stayed. I found Anzu dead beside the signal fire.
+
+Enki looks up.
+
+NINMAH (CONT'D)
+I used the Pulser until his heart answered. He lives again. He will command the way station.
+
+DAMKINA
+My father found one person who did not need him to be king.
+
+Ninmah nods.
+
+Enki brings out the sealed archive case. Anu's warning concerned Alalu, not Damkina. He opens it before her.
+
+Inside are two records. One preserves Alalu's descent from Alam. The other preserves Anu's pure line. The succession laws are written between them, each amendment answering a threat to the reigning house.
+
+DAMKINA
+He told me there was one proof.
+
+ENKI
+There were two.
+
+DAMKINA
+And my father carried the other proof away?
+
+ENKI
+He carried the record of Tiamat. He left the ancestry behind.
+
+Damkina reads the first lines herself.
+
+DAMKINA
+Then both houses taught us that a throne could settle a dispute by erasing the other claimant.
+
+Enki places no defense between her and the tablets.
+
+DAMKINA (CONT'D)
+Keep both. If my son asks where he comes from, let him see the whole argument before anyone tells him which side to love.
+
+Enki closes the case only after she has finished reading.
+
 EXT. ABZU - MINING REGION - DAY
 
 New shafts cut into the earth. Cages descend on chains. Workers emerge with ore on their backs and dust embedded in their skin.
