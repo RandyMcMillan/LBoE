@@ -470,6 +470,66 @@ Then he has chosen exile before I could decree it.
 EA
 He has chosen a destination. Exile is what I call it if he cannot return.
 
+INT. ABANDONED FAMILY ROOMS - LATER
+
+The Family Attendant opens the cabinet before Anu, Ea, Damkina, and Enlil. The wrapped Alam genealogy and exercise tablet lie inside.
+
+ENLIL
+The launch record shows the Tiamat cylinder was copied. Nothing else was removed.
+
+ANU
+And the genealogy?
+
+FAMILY ATTENDANT
+He left it. He said the argument stayed here.
+
+Damkina unwraps the tablets. The exercise record bears Anu's own correction.
+
+DAMKINA
+He told me to find both claims before anyone told me which side to love.
+
+Anu reads the old Alam birth account.
+
+ANU
+The House of Records omitted his descendants because it found no office for them.
+
+EA
+An omission with a reason is still an omission.
+
+ANU
+Place both genealogies in a sealed archive. Include the exercise record and the terms of my accession. No single claimant's version.
+
+ENLIL
+An archive that challenges your descent could be used against you.
+
+ANU
+My accession rests on the combat. If it later rests on destroying his ancestry, then I have learned the wrong lesson from him.
+
+Enlil brings an archive case from Alalu's council chamber. It bears the seal used during Alalu's reign.
+
+Damkina closes the archive case.
+
+DAMKINA
+Who holds the key?
+
+ANU
+The king. With a record of every opening.
+
+EA
+That is still palace control.
+
+ANU
+Yes. I am not going to pretend trust exists because I speak well.
+
+He gives Damkina a duplicate opening register.
+
+ANU (CONT'D)
+You will know when it is opened. You will not need my permission to read your own family's copy.
+
+Damkina accepts the register.
+
+The archive leaves the room under two seals: Anu's new royal seal and the old household seal of Alam's line.
+
 INT. ARMED CHARIOT - COMMAND CABIN - SPACE
 
 Nibiru fills the rear viewport. Its red atmosphere churns around the dark breach.
@@ -521,6 +581,25 @@ Its stones turn across every displayed route. Alalu follows the first boat's int
 
 He reaches it. No wreckage answers his call.
 
+A fragment of the third boat turns beneath him. Its duplicate navigation case is still attached.
+
+Alalu extends the chariot's capture arm. The first contact pulls the fragment against the hull. A new impact warning sounds.
+
+He could release it. Instead he draws the case into the service lock and lets the rest of the wreckage go.
+
+Inside the case, the captain's personal tablet is fused to a navigation crystal. The final crew names remain visible.
+
+Alalu transfers the crystal's last measurements into his course display. The captain's attempted turn reveals a second movement in the debris wave, absent from the observatory model.
+
+He corrects his approach.
+
+ALALU
+Your record was not wasted.
+
+The rescue course still fails. The new measurements give him a few additional measures before the next closure.
+
+He writes the crew names into the flight log. They become witnesses to the crossing, not proof that he was right to order them.
+
 The debris wave turns.
 
 ALALU
@@ -545,3 +624,5 @@ A red-brown planet crosses the sixth position. Then snow-hued Ki turns ahead.
 Alalu selects it.
 
 The damaged craft descends toward the seventh planet.
+
+END OF SEQUENCE 7

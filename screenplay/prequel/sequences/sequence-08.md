@@ -233,7 +233,7 @@ INT. COMMAND CABIN - BEFORE DAWN
 
 The Speaker mast is bent. Alalu opens the exterior control and turns it by hand until the receiver finds Nibiru's distant course.
 
-Static fills the cabin. Beneath it, an old navigation beacon repeats a timing pulse.
+Static fills the cabin. Beneath it, an old navigation transmitter repeats a timing pulse.
 
 The world he left is still transmitting to craft that no longer answer.
 
@@ -299,6 +299,33 @@ Enough to make them build one.
 
 The discovery is physical. Its use is already becoming political.
 
+INT. COMMAND CABIN - LATER
+
+Instrument proof is not enough for Alalu. He wants the metal itself.
+
+He connects two crystal vessels with a capillary tube stripped from the drive repair kit. The first vessel receives marsh water. A heating element warms it while a cooling coil condenses the vapor in the second.
+
+Sediment remains in the first.
+
+He repeats the process with measured batches, keeping each residue separate. The quantities are tiny. The work is slow enough to expose every false assumption.
+
+One batch clouds the cooling coil. Another leaves organic material that mimics a metal trace. Alalu records both failures and changes the filter.
+
+By the next light, the final vessel contains a film of particles at its base.
+
+He places the royal insignia beneath the Beam beside the residue. The instrument identifies the same metal signature at different concentrations.
+
+Alalu touches the residue with a dry probe. A point of gold catches the light.
+
+He transfers it to the sample crystal with the control shaving removed. The crystal now contains method, readings, and a physical trace from Ki.
+
+ALALU
+Let them repeat it.
+
+He seals the crystal and records the exact channel position, water depth, filter changes, and failures.
+
+A proof assembled from those details can survive the person who found it.
+
 Alalu looks back at the chariot's Speaker mast.
 
 His discovery has become a route to a transmission.
@@ -307,7 +334,20 @@ INT. COMMAND CABIN - DAY
 
 Alalu cleans the sample crystals and installs them in the Speaker. He prepares two records: the instrument construction and the repeated measurements.
 
-A third record waits beneath them: his demand.
+He considers including only the three positive readings and the final visible residue. Instead he adds the shallow-water failures, the organic contamination, the clouded cooling coil, and the negative sample from the opposite bank.
+
+ALALU
+A result they cannot test is another royal report.
+
+He attaches the method for repeating the control with Nibiru's own gold. The crystal carrying the royal shaving remains with him as a local reference, but its measured signature enters the record.
+
+He includes the damaged drive and the absence of a return course. The transmission will not pretend that a rescue is unnecessary or that the gold can be carried by his craft alone.
+
+Finally he adds the positions of the marsh stakes and the short local day. A later crew will know where to land and how much light to expect.
+
+The packet becomes an account of discovery rather than a portrait of infallibility.
+
+A third record waits beneath it: his demand.
 
 He writes, deletes, and writes again.
 
@@ -388,10 +428,33 @@ INT. ALALU'S CHARIOT - KI - DAY
 
 Alalu closes the Speaker.
 
+The confirmation light carries no agreement. It proves only that the message left.
+
+He opens the survival inventory and divides the food into two columns: one for the expected answer interval, one for the possibility that no answer comes.
+
+He assigns the damaged drive crystals to water purification, heat, and the Speaker in that order. The weapons receive no power allocation.
+
+At the marsh boundary, he plants additional stakes to mark the changing water level. At the forest edge, he hangs a catchment cloth to collect rain if it comes.
+
+He writes a new instruction beneath his earlier purpose.
+
+ALALU
+If no answer arrives, continue the record. Do not consume the proof to preserve the claimant.
+
+He seals the gold crystal where a rescue crew can find it without opening the weapon compartment.
+
 Outside, fish move through the marsh. The dead creature remains beside the distant pond. The forest holds fruit. The gold sample rests in its crystal.
+
+Alalu has begun to survive before anyone agrees that he should.
+
+He returns to the Speaker and checks the receiver once.
+
+Only static.
 
 Alalu watches the sky for an answer.
 
 No answer comes before the light changes.
 
 FADE OUT.
+
+END OF SEQUENCE 8

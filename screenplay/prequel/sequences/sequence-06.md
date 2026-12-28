@@ -351,6 +351,100 @@ Anu turns toward the door.
 ANU
 I am willing to give the city one ending it can witness.
 
+INT. PALACE - THRONE ROOM - NIGHT
+
+Alalu sits alone with the Tiamat copy hidden beneath a pile of fleet reports.
+
+Anu enters carrying no cup.
+
+ALALU
+Has the council sent its cupbearer to surrender for them?
+
+ANU
+I came without the council.
+
+ALALU
+That is how every coup begins.
+
+ANU
+Then let this one begin with an offer.
+
+Anu places a division of authority before him.
+
+ANU (CONT'D)
+Remain king. Transfer the military and launch command to a public council. Publish the complete atmospheric record. Accept a review of the tower and the fleet.
+
+Alalu reads each condition.
+
+ALALU
+I keep the crown after you have taken the means to defend it.
+
+ANU
+The crown would still direct the remedies. It could not direct them against the districts.
+
+ALALU
+And if the council delays while the fields die?
+
+ANU
+Its delay would be public. Its members could be replaced without another palace death.
+
+ALALU
+You offer me Lahma's power with Anu's succession waiting at the door.
+
+ANU
+I offer you a reign that does not require the second strike to prove the first was wise.
+
+Alalu looks toward the armory towers.
+
+ALALU
+If I surrender the launch command tonight, your officers will arrest me before dawn.
+
+ANU
+I can sign an order guaranteeing your person.
+
+ALALU
+Your officers are not here to sign it with you.
+
+ANU
+No. I am.
+
+ALALU
+Then you have not yet acquired the authority you ask me to trust.
+
+Anu cannot deny it.
+
+Alalu folds the offer and returns it.
+
+ALALU
+Ask the council to renew my authority with limits. I will consider it.
+
+ANU
+They will not renew it. They no longer believe your commands can obtain crews.
+
+ALALU
+Then I will obtain a crew that still believes.
+
+ANU
+There is your ending.
+
+Alalu's hand rests on the hidden Tiamat copy.
+
+ALALU
+You came to offer a compromise you knew I would refuse.
+
+ANU
+I came to learn whether you could survive a throne you did not fully command.
+
+ALALU
+And can you?
+
+ANU
+I intend to find out.
+
+He leaves the division order on the throne step.
+
+Alalu reads it again after Anu has gone. He does not tear it. He places it with the fleet records and keeps the Tiamat copy hidden.
+
 EXT. AGADE - PUBLIC SQUARE - DAY
 
 The old combat ring has been cleared. No canopy shelters the crowd.
@@ -501,3 +595,5 @@ Ea tries to reach Alalu through the crowd. Damkina is closer, but a rank of newl
 For an instant Alalu and his daughter see one another. She does not call him back.
 
 Alalu turns toward the crowd's outer edge.
+
+END OF SEQUENCE 6
