@@ -4,7 +4,7 @@ All generated images for the saga, ordered by story chronology (prequel → main
 Binaries are delivered via the artifact library (IDs listed per image); place the PNGs in this
 directory (`screenplay/art/images/`) in a single commit from a machine with git credentials.
 
-Total: 35 images.
+Total: 47 images (35 story images + 12 prop/artifact detail studies).
 
 ---
 
@@ -278,3 +278,82 @@ Artifact: 1a2ba7ba-4512-8af5-8000-1b6a3e4b3885
 Design governance: all Enki depictions follow `screenplay/art/characters/enki.md` (six era
 variants; no bearded sky-god, trident, halo, or glow). Nibiru material culture follows
 `screenplay/art/background/nibiru-cultural-traditional-art.md`.
+
+---
+
+## Props and Artifacts — Detailed Design Studies
+
+Museum-lit prop photography for the art department, ordered by story chronology.
+
+### lboe-prop-paired-seals.png — The paired treaty seals (1536x1024)
+Two cylinder seals of dark polished stone with gold bands — sun disk and serpent star —
+that complete each other only when rolled side by side; clay tablet with both impressions
+interlocked.
+Placement: Prequel Seq 1 / Seq 6 (treaty art; see nibiru-cultural-traditional-art.md §treaty).
+Artifact: 1a2ba8a5-bfd2-8938-8000-1b6a30568d50
+
+### lboe-prop-broken-staff.png — The broken staff (1536x1024)
+Ceremonial command staff of dark wood banded with gold, broken cleanly in two; succession
+marks ending at the break.
+Placement: Prequel Seq 3 / Seq 6 (succession and deposition).
+Artifact: 1a2ba8a8-85b2-849d-8000-1b6a1918dd64
+
+### lboe-prop-mourning-branch.png — Mourning branch and acclamation stalk (1536x1024)
+A stripped pale branch, bark scored with one cut per dead crew member, beside a fresh green
+acclamation stalk — the paired grammar of grief and honor.
+Placement: Prequel (memorial and acclamation rites; fleet losses).
+Artifact: 1a2ba8a8-3512-82e8-8000-1b6a0f19213b
+
+### lboe-prop-grain-bowls.png — Fleet memorial grain bowls (1536x1024)
+A row of clay bowls incised with lost ships' marks, each holding one measure of grain; the
+last inverted and empty; an empty plate at the feast table's edge.
+Placement: Prequel (fleet memorial; scheduled mourning).
+Artifact: 1a2ba8a8-d672-8675-8000-1b6a16721af2
+
+### lboe-prop-marriage-tablet.png — Ea and Damkina's marriage tablet (1536x1024)
+Fine pale clay contract tablet, two seal impressions side by side — one strong and plain,
+one delicate — gold leaf along the top edge; Damkina's plain well-worn personal seal beside it.
+Placement: Prequel / Main Seq 1 flashback (the household that produced Ea).
+Artifact: 1a2ba8a9-fc32-81e7-8000-1b6a66111a10
+
+### lboe-prop-eagle-helmet.png — The Eagle helmet (1536x1024)
+Envoy's flight helmet of dark burnished metal with stylized eagle crest, swept wing ridges,
+engraved feather channels, reed-fiber interior; suit glove beside it.
+Placement: Main Seq 1→2 (Envoy Ea's gear; enki.md era 2).
+Artifact: 1a2ba8a6-a7c2-8ea9-8000-1b6a9493ad52
+
+### lboe-prop-fish-suit.png — The Fish suit (1536x1024)
+Dark amphibious work suit laid on wet reed matting — scaled flexible segments, reed-brown
+reinforcements, mud-stained cuffs, tool belt with the Tester holstered.
+Placement: Main Seq 2 (Eridu founding; enki.md era 3).
+Artifact: 1a2ba8a7-0f72-8a00-8000-1b6a23d20894
+
+### lboe-prop-tester.png — The Tester (1536x1024)
+Compact field instrument of dark metal and bone-white ceramic: probe tip, concentric-ring
+dial, sample vials of marsh water clipped along its spine, mud in the seams.
+Placement: Main Seq 2 onward (Enki's constant companion; enki.md).
+Artifact: 1a2ba8a7-64d2-886c-8000-1b6a3b9d4d13
+
+### lboe-prop-record-seal.png — The record seal (1536x1024)
+Shoulder-mounted record seal of deep-blue stone and gold: rotating cylinder in an inscribed
+frame, hinged magnifying lens above; a tablet bearing its official impression.
+Placement: Main Seq 3 onward (House of Records; enki.md era 4).
+Artifact: 1a2ba8a7-ce02-8856-8000-1b6ad87de563
+
+### lboe-prop-seed-containers.png — The seed containers (1536x1024)
+Grid of small sealed clay-and-reed containers, each stoppered and incised with one
+plant-sign; one open showing pale seeds; the folded reed helmet beside them.
+Placement: Main Seq 5 (the Protector's kit; enki.md era 5).
+Artifact: 1a2ba8a9-8ec2-8069-8000-1b6a8fe6e913
+
+### lboe-prop-oath-tablet.png — The oath tablet (1536x1024)
+Large circular clay tablet bearing nine distinct palm impressions around the central decree,
+oil-flame reflections on its surface.
+Placement: Main Seq 6 "The Oath".
+Artifact: 1a2ba8a6-2d62-8a73-8000-1b6adedcb471
+
+### lboe-prop-ark-model.png — The builder's model of the vessel (1536x1024)
+Shipwright's clay model of the broad sealed-roof vessel, hull incised with measuring marks
+and seam lines; calipers, reed stylus, and the corner of the lapis tablet beside it.
+Placement: Main Seq 7 "The Reed Wall" (the build; companion to the lapis tablet prop).
+Artifact: 1a2ba8a9-2d62-823b-8000-1b6afb4705e1
