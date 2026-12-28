@@ -30,6 +30,77 @@ TIME CUT:
 
 Days pass in measured air and rationed water.
 
+A seam begins to weep beside the animal pens. At first the drops are small enough to catch in a cup. Then the cup fills too quickly.
+
+Ham presses a cloth against it. The water finds another path.
+
+HAM
+The successful joint is on the other side.
+
+ZIUSUDRA
+Then we make this side the same.
+
+The young Boatwright crawls beneath the sleeping platform. She finds two planks pulling in opposite directions.
+
+BOATWRIGHT
+Not the pitch. The turn forced the joint.
+
+She calls for oiled hide, a thin batten, and wooden pegs. Shem unloads part of his family's food chest to reach the repair tools.
+
+NINAGAL
+Do not move the lower ballast.
+
+ZIUSUDRA
+We are moving food.
+
+NINAGAL
+Food is ballast now.
+
+Ziusudra looks at the leaking seam and the remaining stores.
+
+ZIUSUDRA
+Move only what the repair requires. Record every jar.
+
+EMZARA
+The jar does not care whether it is recorded.
+
+ZIUSUDRA
+The person who receives its water does.
+
+Ninagal guides the vessel through a slower turn while the passengers shift their weight together.
+
+The Boatwright drives the last peg. The leak slows, then stops.
+
+No one cheers this time. They return the jars and resume their places.
+
+TIME CUT:
+
+A child develops fever. Batanash's instruction at the healing court returns as work: mats separated, water boiled, those recovered caring for the sick.
+
+Ninagal measures the air at morning and evening.
+
+NINAGAL
+If everyone remains awake, the air shortens. If everyone sleeps, no one watches the seams.
+
+ZIUSUDRA
+Then watches rotate. Sleep is a duty too.
+
+A PASSENGER grips his arm.
+
+PASSENGER
+Did your god tell you how long?
+
+ZIUSUDRA
+He told me six days to build.
+
+PASSENGER
+That was not what I asked.
+
+ZIUSUDRA
+No. I do not know how long.
+
+The Passenger releases him and steps back. Others who waited for Ziusudra's promise turn toward Ninagal's next instruction.
+
 The hull rolls less. Rain becomes a continuous drumming above them.
 
 Seven days after the first wave, the great impacts cease. The rain continues.
@@ -128,13 +199,57 @@ He lights aromatic wood beneath it.
 
 Smoke rises into clear air.
 
+EXT. MOUNT SALVATION - SURVIVOR CAMP - LATER
+
+The survivors unload the remaining stores. Emzara arranges the jars by measure while Shem lists the households.
+
+SHEM
+At the present ration, we can plant and eat until the first harvest.
+
+EMZARA
+Only if no one calls part of it an offering.
+
+Ziusudra looks at the altar.
+
+ZIUSUDRA
+The offering is already made.
+
+EMZARA
+Then let it be the last thing we give before the children eat.
+
+The young Boatwright tests the vessel's lower seams and finds one repair already loosening.
+
+BOATWRIGHT
+If we leave the hull here, we can use its timber for houses.
+
+HAM
+It carried us. We should preserve it.
+
+BOATWRIGHT
+Preserving it does not shelter anyone.
+
+Ninagal runs a hand along the hull.
+
+NINAGAL
+Keep the central passage. Let it store the records and the seed. The outer planks can become houses.
+
+Ziusudra nods.
+
+ZIUSUDRA
+No house built from it belongs to one family alone until every family has shelter.
+
+The survivors begin dismantling the outer sections. The central passage remains above the mud, holding the cedar box.
+
+A child asks Emzara whether the gods will live with them.
+
+EMZARA
+If they come, they will need a house like anyone else.
+
 EXT. ARRATA - TWIN PEAK - DAY
 
 Enki and Enlil descend in separate Whirlwinds.
 
-They meet on bare rock. For a moment the catastrophe has reduced them to two brothers who remain alive.
-
-They lock arms.
+They meet on bare rock. Enlil opens his arms. Enki steps into the embrace, and they lock arms without speaking.
 
 Enlil smells the smoke.
 
@@ -323,6 +438,62 @@ Enlil considers the labor before him and the people refusing the old terms.
 ENLIL
 Land and seed will be allotted to households. Their laws will govern their families. Work for the common works will be agreed between councils.
 
+Ziusudra opens his own tablet.
+
+ZIUSUDRA
+Water before gold. Grain before monuments. No closure of a channel by verbal order. Any ration change enters both our records on the same day.
+
+ENLIL
+You expect my officers to accept a human record.
+
+ZIUSUDRA
+I expect the record to outlive the officer.
+
+Enlil looks at Enki, who offers no rescue.
+
+NINMAH
+The birth mothers' names are already in the chests. Add these decisions to them.
+
+Ziusudra continues.
+
+ZIUSUDRA
+No person assigned to a task without their household present. No oath taken from people who are forbidden to hear its purpose. No punishment for asking why a ship has no human names.
+
+MARDUK
+You would limit our command because you survived one disaster.
+
+ZIUSUDRA
+No. I would limit your secrecy because you chose one.
+
+Enlil studies the surviving workers. They are too few for the tasks already listed.
+
+ENLIL
+The works will require more than agreements when the next disaster comes without warning.
+
+ZIUSUDRA
+Then ask for emergency labor with a stated end. Do not make emergency the permanent form of rule.
+
+Enlil looks at Ninmah.
+
+NINMAH
+You told me you would not reject what remains. This is what remains.
+
+Enlil turns back to Ziusudra.
+
+ENLIL
+Water and grain first. Records in both households. Emergency labor ends when the stated danger ends. If your councils fail to provide the agreed crews, I will hear their reasons before I replace them.
+
+ZIUSUDRA
+And if your officers fail to provide the agreed rations?
+
+ENLIL
+You will hear my reason before you refuse the work.
+
+ZIUSUDRA
+Not before. On the same day.
+
+Enlil nods once.
+
 ZIUSUDRA
 And worship?
 
@@ -365,6 +536,40 @@ The mission continues.
 
 Marduk hears him.
 
+INT. CEDAR MOUNTAINS - RECORD CHAMBER - DAY
+
+Ninki opens the bundle of human records before Ziusudra, Emzara, and the household leaders.
+
+The tablets contain Adamu and Ti-Amat's first lessons, the birth mothers' names, and the care ward's rules. They contain no list of the people Ziusudra left behind.
+
+ZIUSUDRA
+These are the lives they chose to remember.
+
+NINKI
+They are the lives I could carry. Now you can add yours.
+
+Emzara places the hatch rubbing beside the tablets. The names written during the last boarding have transferred imperfectly, but every line remains legible.
+
+EMZARA
+These are not ancestors yet. They are the people who built with us.
+
+Ziusudra opens a new tablet. He begins with the Woman who gave grain and her son with the roof peg.
+
+Ninki gives him the care-ward rule.
+
+NINKI
+Put this before the names. Otherwise a later reader may think the people were important because they were useful.
+
+Ziusudra lays it at the head of the record.
+
+ZIUSUDRA
+And the ones who were not useful?
+
+NINKI
+Already there.
+
+Ziusudra reads the first names of the failed children in the care ward. He adds no office beside them.
+
 EXT. NEW FACILITIES - LION MONUMENT SITE - DAY
 
 Workers carve a lion from bedrock beside two artificial peaks designed by Ningishzidda. Enki studies the monument's face.
@@ -390,6 +595,60 @@ An Earth still in mud and too few people to restore it.
 
 MARDUK
 Then give me land and people.
+
+Ningishzidda sets the monument plan between them.
+
+NINGISHZIDDA
+The peaks carry instruments, not dominion. The lion tells later builders where the corridor lies. Why should its face rule anyone?
+
+MARDUK
+Because a face outlasts a command.
+
+NINGISHZIDDA
+Then let it be the face of the one who measured it.
+
+MARDUK
+You learned measurement in my father's house while I held Lahmu together.
+
+NINGISHZIDDA
+And I returned to Earth while you made a home of the way station. Neither journey gives you a people.
+
+Sarpanit arrives with water for the workers and hears the last of it.
+
+MARDUK
+My household is already a people.
+
+SARPANIT
+We are a household. Do not make us numerous because you need an argument.
+
+Marduk turns to her.
+
+MARDUK
+You heard Enki promise my time.
+
+SARPANIT
+I heard you ask him to say it publicly because you knew it would bind him. He refused. Do not turn the refusal into a second promise.
+
+Enki looks at his son.
+
+ENKI
+I have given you promises when I should have given you work and a straight answer.
+
+MARDUK
+Then give me the straight answer now.
+
+ENKI
+No whole Earth. Not now. Not by inheritance.
+
+Marduk's hand closes around the map's edge.
+
+ENKI (CONT'D)
+A domain can be assigned. A people cannot. If they choose you later, I will not prevent it.
+
+MARDUK
+And Enlil will?
+
+Enlil says nothing. Marduk gives a single nod, as though Enlil has spoken.
 
 Voices rise around the planning table. Ninurta, Nannar, and Enki's sons all press claims.
 
@@ -439,7 +698,7 @@ He sets it beside a row of blank clay.
 
 The flower-lineage object rests nearby. Its resin seal is cracked, but the dried shape remains visible.
 
-Ninki enters with water. She has aged less than the river outside has changed.
+Ninki enters with water. New gray marks her hair at the temples.
 
 NINKI
 You stopped at the blessing.
