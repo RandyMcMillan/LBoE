@@ -61,6 +61,72 @@ Give them another inheritance.
 
 An takes the stylus. His hand shakes from fatigue. He steadies it against the tablet's edge.
 
+EXT. NIBIRU - TRUCE CAMP - DAY
+
+The treaty tablet stands between the northern and southern delegations. Neither side has signed the final seal.
+
+The Southern Captain opens a map of the irrigation districts.
+
+SOUTHERN CAPTAIN
+The northern army occupies the upper gates. If one throne controls both army and water, surrender will only be slower.
+
+AN
+Then the gates receive two keepers. One from each army.
+
+NORTHERN OFFICER
+A gate with two commands will never open.
+
+AN
+It will open when both keepers agree. That is the purpose.
+
+The Northern Officer looks at the prisoners being carried from the trench.
+
+NORTHERN OFFICER
+And when they disagree?
+
+AN
+The gate remains closed. A closed gate is easier to repair than a dead district.
+
+The Emissary writes the condition.
+
+SOUTHERN CAPTAIN
+Prisoners exchanged without ransom. Officers return to their districts. No commander enters the capital during the marriage rite.
+
+NORTHERN OFFICER
+You ask us to disarm before the throne exists.
+
+SOUTHERN CAPTAIN
+I ask the throne to begin before either army becomes its bodyguard.
+
+An looks at the empty third column on the tally tablet.
+
+AN
+No prisoners. The third column becomes the names of those assigned to rebuild the waterworks.
+
+The Young Soldier changes the heading.
+
+A southern engineer and a northern engineer are entered first.
+
+EMISSARY
+And the crown?
+
+AN
+The crown accepts a limit before it receives an army.
+
+He writes that the royal granaries open under joint seals during any famine. The Northern Officer reads the clause.
+
+NORTHERN OFFICER
+A later king can rewrite it.
+
+AN
+A later king can rewrite everything here. I am leaving witnesses who will remember the first reason.
+
+The Southern Captain signs.
+
+An signs after him.
+
+Only then does the shared seal descend.
+
 EXT. NIBIRU - BURIAL FIELDS - DAY
 
 Northern and southern dead enter parallel trenches. There is no royal music.
@@ -111,6 +177,36 @@ There is no office to inherit.
 He closes the cabinet.
 
 Through the closing doors, Alam watches his half brother lifted before the court.
+
+INT. ALAM'S HOUSEHOLD - NIGHT
+
+Alam, now grown, copies his own birth account onto a household tablet. His young son watches from the floor.
+
+ALAM'S SON
+Why keep a record that says you did not rule?
+
+ALAM
+Because the other record says I did not exist.
+
+He adds no claim of kingship to the copy. He enters the names of his spouse, his children, and the household that received him after the succession changed.
+
+ALAM'S SON
+Will they punish us for keeping it?
+
+ALAM
+If they find it.
+
+ALAM'S SON
+Then why not call yourself king?
+
+Alam looks toward the palace lamps.
+
+ALAM
+Because I remember the war before this peace. I will not make you its next soldier to prove that I was once first.
+
+He seals the tablet in the family archive.
+
+The choice preserves a grievance without ending it.
 
 INT. PRIVATE ARCHIVE - NIGHT
 
@@ -540,3 +636,5 @@ Alalu bows too quickly. Anu notices that the obedience contains no agreement.
 The gold catches the light. The missile casts a narrow shadow across the model planet.
 
 Outside the dome, dust crosses the dry fields and settles against the observatory steps.
+
+END OF SEQUENCE 1

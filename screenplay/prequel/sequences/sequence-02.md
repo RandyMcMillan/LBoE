@@ -383,6 +383,103 @@ Until the council answers.
 
 Ea leaves with two princes who can authenticate the summons.
 
+INT. PALACE - PRIVATE GRAIN CHAMBER - NIGHT
+
+Lahma opens the reserve ledger for Lahama. The quantities are worse than the public ration figures.
+
+LAHAMA
+You told the court the northern stores were sufficient.
+
+LAHMA
+They are sufficient to move the palace district if the lower wells fail.
+
+LAHAMA
+And the other districts?
+
+Lahma places three markers on the map: gold fleet, volcanic strike, evacuation.
+
+LAHMA
+If I choose the fleet, every boat and crystal goes to the Bracelet. If it fails, no craft remains to move the grain. If I choose the mountains, the ash may foul the wells before the air improves. If I announce evacuation without either remedy, every road fills before the carts are ready.
+
+LAHAMA
+So you wait for an option that costs nothing.
+
+LAHMA
+I wait for the savants to tell me which cost I can survive.
+
+LAHAMA
+You are the king. They are waiting for the same answer from you.
+
+Lahma turns to a fourth marker: a limited fleet of unmanned probes.
+
+LAHMA
+Alalu's instruments have produced a new interval. I can authorize more probes without choosing the fleet.
+
+LAHAMA
+Then authorize them publicly. Let the city see a decision smaller than salvation.
+
+LAHMA
+Alalu will call it hesitation.
+
+LAHAMA
+Let him. A small decision that exists is harder to resist than a perfect one you keep private.
+
+Lahma writes the probe authorization. He does not sign the fleet order.
+
+LAHMA
+And if the probes fail?
+
+LAHAMA
+Then the failure will belong to instruments, not crews.
+
+LAHMA
+You make it sound easy.
+
+LAHAMA
+No. I make it sound survivable.
+
+He signs.
+
+A PALACE HERALD waits at the door with reports of weapons leaving the old storehouse.
+
+HERALD
+Shall the princes be arrested?
+
+Lahma looks at the map. An arrest would require troops from the water courts.
+
+LAHMA
+Summon the council for dawn. Let them present the demand before the city.
+
+HERALD
+And if the princes demand your abdication?
+
+LAHMA
+Then the council will decide whether hesitation is a capital offense.
+
+After the Herald leaves, Lahama reads the signed probe order.
+
+LAHAMA
+You have chosen to defend the throne before the decision.
+
+LAHMA
+I have chosen to keep the city intact until dawn.
+
+INT. PALACE - COUNCIL ANTECHAMBER - LATER
+
+Lahma watches council members arrive. Military commanders enter in numbers that suggest the vote will become an arrest.
+
+He closes the doors.
+
+LAHMA
+Dissolve the council until the districts are calm.
+
+The Herald stares at him.
+
+LAHMA (CONT'D)
+If the vote occurs tonight, the army will not accept its result.
+
+The order to dissolve is recorded. Lahma preserves the probe authorization beside it.
+
 INT. AGADE PALACE - COUNCIL ANTECHAMBER - DAWN
 
 Ea waits with the signed demand. The council doors remain sealed.
@@ -573,6 +670,69 @@ His body strikes the palace court.
 
 Alalu remains above the drop. His hand is still open.
 
+EXT. PALACE - LOWER COURT - CONTINUOUS
+
+Alalu descends alone. Lahma's body lies beneath the tower. Lahama kneels beside it.
+
+The princes wait for his first public words.
+
+ALALU
+The king fell during the struggle.
+
+LAHAMA
+You were holding him.
+
+Alalu looks at his open hand.
+
+ALALU
+Yes.
+
+LAHAMA
+Then say that before the story reaches the streets.
+
+The Herald approaches with an announcement tablet.
+
+HERALD
+How shall the death be entered?
+
+Alalu watches a group of citizens recoil from the body. Others look ready to flee the palace district.
+
+ALALU
+Enter that Lahma attacked and fell. Enter that I was present. Enter that the princes are summoned to witness the succession.
+
+LAHAMA
+Not the manner of your grip?
+
+ALALU
+The oath chamber will hear the manner.
+
+LAHAMA
+The court is hearing your first account now.
+
+Alalu kneels beside Lahma. He could close the dead king's eyes. His hand stops above the face.
+
+A PRINCE calls from the gate.
+
+PRINCE
+The southern guard is withdrawing. If they think Lahma defeated you, they will close the district.
+
+Alalu stands.
+
+ALALU
+Open the palace stores. Let the city see grain before it hears the detail.
+
+LAHAMA
+You would use bread to purchase the hour of your innocence.
+
+ALALU
+I would use bread to keep the hour from becoming another death.
+
+He orders the stores opened. It is a useful act and a self-protective one. He allows both to stand in the record.
+
+The Herald writes.
+
+Alalu looks once more at Lahma, then turns toward the throne room.
+
 INT. PALACE - THRONE ROOM - LATER
 
 Alalu enters with Lahma's broken staff. The princes fall silent.
@@ -597,3 +757,5 @@ ALALU (CONT'D)
 Let the princes witness their king.
 
 No one answers with one voice.
+
+END OF SEQUENCE 2
