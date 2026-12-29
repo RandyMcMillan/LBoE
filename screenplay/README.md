@@ -69,6 +69,7 @@ The return of the Weapons of Terror, Sumer's destruction, and the completion of 
 - `development/`: source map, character guide, continuity, motifs, and review records.
 - `main-film/`: outline, treatment, sequence drafts, and assembled screenplay.
 - `prequel/`: outline, treatment, sequence drafts, and assembled screenplay.
+- `development/`: also holds `references.md` — external primary-source corpora, in-repo canon docs, page-file citation convention, and the image-generation workflow. Consult it before research or art-direction tasks.
 
 ## Workflow constraint
 

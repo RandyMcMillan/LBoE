@@ -198,6 +198,12 @@ to screenplay topic branch incrementally" — each stable stage gets its own
 commit on the `screenplay` branch, and existing repository source files remain
 unchanged.
 
+## References for agents
+
+- `screenplay/development/references.md` — the reference library: external primary-source corpora (ORACC/AMGG, ETCSL, eBL), in-repo canon docs, page-file citation convention, and the image-generation workflow. Consult it before research or art-direction tasks.
+- Character/appearance canon: `screenplay/art/characters/enki.md` (source-text appearance canon) and `screenplay/art/background/nibiru-cultural-traditional-art.md`.
+- Image program: prompt cards in `screenplay/art/images/batch-5-prompts.md`; canonical index `screenplay/art/images/images.md`.
+
 ## Security considerations
 
 - The app is a self-contained local TUI: no network access, no file I/O at
