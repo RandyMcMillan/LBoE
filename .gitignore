@@ -22,6 +22,6 @@
 !scripts/
 !scripts/*.sh
 !screenplay/
-!screenplay/art/
-!screenplay/art/images/
+!screenplay/*/
+!screenplay/*/*/
 !screenplay/art/images/*.png
