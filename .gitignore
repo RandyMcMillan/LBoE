@@ -21,3 +21,7 @@
 !.github/workflows/*.yml
 !scripts/
 !scripts/*.sh
+!screenplay/
+!screenplay/art/
+!screenplay/art/images/
+!screenplay/art/images/*.png
