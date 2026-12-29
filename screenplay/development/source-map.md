@@ -61,3 +61,23 @@ Read the repository README, the opening introduction pages, and the opening/syno
 ## Rights and originality boundary
 
 Zecharia Sitchin's book supplies this repository's distinctive reconstruction and wording. Before commercial production, secure the appropriate adaptation rights or rebuild the screenplay from independently researched public-domain Mesopotamian sources. Development documents here use original scene organization, characterization, and dialogue rather than treating possession of the text as a grant of film rights.
+
+## Primary-source corpora
+
+Public-domain Mesopotamian sources that ground-truth Sitchin's retelling and support the rights-clean rebuild path above. First stop for art direction: AMGG's canonical iconography of each deity.
+
+- AMGG — Ancient Mesopotamian Gods and Goddesses (UPenn): scholarly articles on Enki/Ea, Enlil, Anu, Ninmah/Ninharsag, Marduk, and the rest — canonical attributes and iconography.
+
+https://oracc.museum.upenn.edu/amgg
+
+- ORACC project list (UPenn): the corpus hub — ePSD2 (Pennsylvania Sumerian Dictionary), DCCLT (lexical texts), OGSL (global sign list), CDLI (cuneiform tablet archive).
+
+https://oracc.museum.upenn.edu/projectlist.html
+
+- ETCSL — Electronic Text Corpus of Sumerian Literature (Oxford): the Sumerian narrative poems — Enki and Ninhursag, Enki's journeys, the Sumerian flood story, city laments.
+
+https://etcsl.orinst.ox.ac.uk/
+
+- eBL — Electronic Babylonian Library (Munich): the Akkadian narratives — Atrahasis, Enūma Eliš, Gilgameš.
+
+https://www.ebl.lmu.de/
