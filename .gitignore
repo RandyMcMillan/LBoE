@@ -25,3 +25,5 @@
 !screenplay/*/
 !screenplay/*/*/
 !screenplay/art/images/*.png
+!examples/
+!examples/*.rs

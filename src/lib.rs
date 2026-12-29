@@ -321,22 +321,70 @@ pub struct Chapter {
 }
 
 pub static CHAPTERS: &[Chapter] = &[
-    Chapter { title: "Introduction",  pages: INTRO    },
-    Chapter { title: "Tablet  I",     pages: TABLET1  },
-    Chapter { title: "Tablet  II",    pages: TABLET2  },
-    Chapter { title: "Tablet  III",   pages: TABLET3  },
-    Chapter { title: "Tablet  IV",    pages: TABLET4  },
-    Chapter { title: "Tablet  V",     pages: TABLET5  },
-    Chapter { title: "Tablet  VI",    pages: TABLET6  },
-    Chapter { title: "Tablet  VII",   pages: TABLET7  },
-    Chapter { title: "Tablet  VIII",  pages: TABLET8  },
-    Chapter { title: "Tablet  IX",    pages: TABLET9  },
-    Chapter { title: "Tablet  X",     pages: TABLET10 },
-    Chapter { title: "Tablet  XI",    pages: TABLET11 },
-    Chapter { title: "Tablet  XII",   pages: TABLET12 },
-    Chapter { title: "Tablet  XIII",  pages: TABLET13 },
-    Chapter { title: "Tablet  XIV",   pages: TABLET14 },
-    Chapter { title: "Glossary",      pages: GLOSSARY },
+    Chapter {
+        title: "Introduction",
+        pages: INTRO,
+    },
+    Chapter {
+        title: "Tablet  I",
+        pages: TABLET1,
+    },
+    Chapter {
+        title: "Tablet  II",
+        pages: TABLET2,
+    },
+    Chapter {
+        title: "Tablet  III",
+        pages: TABLET3,
+    },
+    Chapter {
+        title: "Tablet  IV",
+        pages: TABLET4,
+    },
+    Chapter {
+        title: "Tablet  V",
+        pages: TABLET5,
+    },
+    Chapter {
+        title: "Tablet  VI",
+        pages: TABLET6,
+    },
+    Chapter {
+        title: "Tablet  VII",
+        pages: TABLET7,
+    },
+    Chapter {
+        title: "Tablet  VIII",
+        pages: TABLET8,
+    },
+    Chapter {
+        title: "Tablet  IX",
+        pages: TABLET9,
+    },
+    Chapter {
+        title: "Tablet  X",
+        pages: TABLET10,
+    },
+    Chapter {
+        title: "Tablet  XI",
+        pages: TABLET11,
+    },
+    Chapter {
+        title: "Tablet  XII",
+        pages: TABLET12,
+    },
+    Chapter {
+        title: "Tablet  XIII",
+        pages: TABLET13,
+    },
+    Chapter {
+        title: "Tablet  XIV",
+        pages: TABLET14,
+    },
+    Chapter {
+        title: "Glossary",
+        pages: GLOSSARY,
+    },
 ];
 
 // ── App state ──────────────────────────────────────────────────────────────────
@@ -422,8 +470,7 @@ impl App {
 
     pub fn toc_next(&mut self) {
         let i = self.toc_state.selected().unwrap_or(0);
-        self.toc_state
-            .select(Some((i + 1).min(CHAPTERS.len() - 1)));
+        self.toc_state.select(Some((i + 1).min(CHAPTERS.len() - 1)));
     }
 
     pub fn toc_prev(&mut self) {
@@ -478,10 +525,10 @@ pub fn wrap_text(text: &str, width: usize) -> Vec<String> {
 // ── Rendering ─────────────────────────────────────────────────────────────────
 
 const AMBER: Color = Color::Rgb(255, 176, 0);
-const GOLD:  Color = Color::Rgb(212, 175, 55);
+const GOLD: Color = Color::Rgb(212, 175, 55);
 const STONE: Color = Color::Rgb(200, 185, 150);
-const DIM:   Color = Color::Rgb(120, 110, 80);
-const BG:    Color = Color::Rgb(18, 14, 8);
+const DIM: Color = Color::Rgb(120, 110, 80);
+const BG: Color = Color::Rgb(18, 14, 8);
 
 pub fn render_toc(f: &mut Frame, app: &mut App) {
     let area = f.area();
@@ -494,9 +541,7 @@ pub fn render_toc(f: &mut Frame, app: &mut App) {
             Span::styled(" \u{2726} ", Style::default().fg(AMBER)),
             Span::styled(
                 "THE LOST BOOK OF ENKI",
-                Style::default()
-                    .fg(AMBER)
-                    .add_modifier(Modifier::BOLD),
+                Style::default().fg(AMBER).add_modifier(Modifier::BOLD),
             ),
             Span::styled(" \u{2726} ", Style::default().fg(AMBER)),
         ]))
@@ -528,10 +573,7 @@ pub fn render_toc(f: &mut Frame, app: &mut App) {
         .map(|(i, ch)| {
             let pages = ch.pages.len();
             let line = Line::from(vec![
-                Span::styled(
-                    format!(" {:>2}. ", i + 1),
-                    Style::default().fg(DIM),
-                ),
+                Span::styled(format!(" {:>2}. ", i + 1), Style::default().fg(DIM)),
                 Span::styled(
                     ch.title,
                     Style::default().fg(STONE).add_modifier(Modifier::BOLD),
@@ -651,12 +693,15 @@ pub fn render_reading(f: &mut Frame, app: &mut App) {
         .track_symbol(Some("\u{2502}"))
         .thumb_symbol("\u{2588}");
 
-    app.scrollbar_state = ScrollbarState::new(total_lines.saturating_sub(content_height))
-        .position(app.scroll);
+    app.scrollbar_state =
+        ScrollbarState::new(total_lines.saturating_sub(content_height)).position(app.scroll);
 
     f.render_stateful_widget(
         scrollbar,
-        content_area.inner(Margin { vertical: 1, horizontal: 0 }),
+        content_area.inner(Margin {
+            vertical: 1,
+            horizontal: 0,
+        }),
         &mut app.scrollbar_state,
     );
 
@@ -696,18 +741,14 @@ pub fn run_app() -> Result<(), io::Error> {
     result
 }
 
-fn event_loop<B: ratatui::backend::Backend>(
-    terminal: &mut Terminal<B>,
-) -> Result<(), io::Error> {
+fn event_loop<B: ratatui::backend::Backend>(terminal: &mut Terminal<B>) -> Result<(), io::Error> {
     let mut app = App::new();
     let mut last_width: u16 = 0;
 
     loop {
-        terminal.draw(|f| {
-            match app.view {
-                View::Toc => render_toc(f, &mut app),
-                View::Reading => render_reading(f, &mut app),
-            }
+        terminal.draw(|f| match app.view {
+            View::Toc => render_toc(f, &mut app),
+            View::Reading => render_reading(f, &mut app),
         })?;
 
         let current_width = terminal.size()?.width;
@@ -769,4 +810,225 @@ fn event_loop<B: ratatui::backend::Backend>(
     }
 
     Ok(())
+}
+
+// ── Corpus builder ─────────────────────────────────────────────────────────────
+
+pub mod corpus {
+    //! Builds ML-consumable corpus files from the embedded page files — the same
+    //! bytes the TUI displays, so the corpus can never drift from the reader.
+    //! Run via `cargo run --example corpus -- <out_dir>`; writes
+    //! `enki-corpus.jsonl` (one record per page) and `enki-book.txt` (full text).
+
+    use std::fmt::Write as _;
+    use std::fs;
+    use std::path::Path;
+
+    /// One corpus record per page file.
+    pub struct Record {
+        pub id: String,
+        pub source: &'static str,
+        pub section: &'static str,
+        pub title: &'static str,
+        pub global_page: usize,
+        pub text: String,
+    }
+
+    /// Machine-friendly section slug for a chapter-catalogue index.
+    fn section_slug(index: usize) -> &'static str {
+        match index {
+            0 => "intro",
+            1..=14 => match index {
+                1 => "tablet1",
+                2 => "tablet2",
+                3 => "tablet3",
+                4 => "tablet4",
+                5 => "tablet5",
+                6 => "tablet6",
+                7 => "tablet7",
+                8 => "tablet8",
+                9 => "tablet9",
+                10 => "tablet10",
+                11 => "tablet11",
+                12 => "tablet12",
+                13 => "tablet13",
+                _ => "tablet14",
+            },
+            _ => "glossary",
+        }
+    }
+
+    /// Normalize a raw page file the way the reader presents it: CR/CRLF → LF,
+    /// U+FFFC stripped, and the trailing standalone page number captured as
+    /// metadata (it is pagination, not content).
+    pub fn normalize_page(raw: &[u8]) -> (String, Option<usize>) {
+        let decoded = String::from_utf8_lossy(raw);
+        let cleaned: String = decoded
+            .chars()
+            .filter(|&c| c != '\u{FFFC}')
+            .map(|c| if c == '\r' { '\n' } else { c })
+            .collect();
+        let mut lines: Vec<&str> = cleaned.lines().collect();
+        let mut page = None;
+        while let Some(last) = lines.last() {
+            let trimmed = last.trim();
+            if trimmed.is_empty() {
+                lines.pop();
+                continue;
+            }
+            if trimmed.chars().all(|c| c.is_ascii_digit()) {
+                page = trimmed.parse().ok();
+                lines.pop();
+            }
+            break;
+        }
+        (lines.join("\n"), page)
+    }
+
+    /// Minimal JSON string escaping; keeps the crate free of serde for this tool.
+    fn escape_json(s: &str) -> String {
+        let mut out = String::with_capacity(s.len() + 8);
+        for c in s.chars() {
+            match c {
+                '"' => out.push_str("\\\""),
+                '\\' => out.push_str("\\\\"),
+                '\n' => out.push_str("\\n"),
+                '\r' => out.push_str("\\r"),
+                '\t' => out.push_str("\\t"),
+                c if (c as u32) < 0x20 => {
+                    let _ = write!(out, "\\u{:04x}", c as u32);
+                }
+                c => out.push(c),
+            }
+        }
+        out
+    }
+
+    /// Build the corpus from the embedded chapter catalogue, in story order.
+    /// Pages whose normalized text is empty are skipped — the source set
+    /// contains one such page (glossary_p246 is a zero-byte file).
+    pub fn build() -> Vec<Record> {
+        let mut records = Vec::new();
+        let mut expected_page = 0usize;
+        for (chapter_index, chapter) in crate::CHAPTERS.iter().enumerate() {
+            let slug = section_slug(chapter_index);
+            for raw in chapter.pages {
+                let (text, parsed) = normalize_page(raw);
+                let global_page = parsed.unwrap_or(expected_page);
+                expected_page = global_page + 1;
+                if text.is_empty() {
+                    eprintln!("corpus: skipping empty page {slug}_p{global_page}");
+                    continue;
+                }
+                records.push(Record {
+                    id: format!("{slug}_p{global_page}"),
+                    source: "book",
+                    section: slug,
+                    title: chapter.title,
+                    global_page,
+                    text,
+                });
+            }
+        }
+        records
+    }
+
+    pub fn write_jsonl(records: &[Record], path: &Path) -> std::io::Result<()> {
+        let mut out = String::new();
+        for r in records {
+            let _ = writeln!(
+                out,
+                "{{\"id\":\"{}\",\"source\":\"{}\",\"section\":\"{}\",\"title\":\"{}\",\"global_page\":{},\"text\":\"{}\"}}",
+                r.id,
+                r.source,
+                r.section,
+                escape_json(r.title),
+                r.global_page,
+                escape_json(&r.text)
+            );
+        }
+        fs::write(path, out)
+    }
+
+    pub fn write_full_text(records: &[Record], path: &Path) -> std::io::Result<()> {
+        let mut out = String::new();
+        for r in records {
+            out.push_str(&r.text);
+            out.push_str("\n\n");
+        }
+        fs::write(path, out)
+    }
+
+    /// Build the corpus and write both outputs under `out_dir`.
+    pub fn run(out_dir: &Path) -> std::io::Result<()> {
+        fs::create_dir_all(out_dir)?;
+        let records = build();
+        let first = records.first().map(|r| r.global_page).unwrap_or(0);
+        let last = records.last().map(|r| r.global_page).unwrap_or(0);
+        let jsonl_path = out_dir.join("enki-corpus.jsonl");
+        let txt_path = out_dir.join("enki-book.txt");
+        write_jsonl(&records, &jsonl_path)?;
+        write_full_text(&records, &txt_path)?;
+        println!(
+            "wrote {} records (pages {}-{}) to {}",
+            records.len(),
+            first,
+            last,
+            out_dir.display()
+        );
+        println!("  {}", jsonl_path.display());
+        println!("  {}", txt_path.display());
+        Ok(())
+    }
+
+    #[cfg(test)]
+    mod tests {
+        use super::*;
+
+        #[test]
+        fn normalize_page_strips_cr_fffc_and_trailing_number() {
+            let mut raw = b"First line\rSecond line".to_vec();
+            raw.extend_from_slice("\u{FFFC}".as_bytes());
+            raw.extend_from_slice(b"\r106\r\n");
+            let (text, page) = normalize_page(&raw);
+            assert_eq!(text, "First line\nSecond line");
+            assert_eq!(page, Some(106));
+        }
+
+        #[test]
+        fn normalize_page_without_number_keeps_text() {
+            let raw = b"Only text, no page number\n";
+            let (text, page) = normalize_page(raw);
+            assert_eq!(text, "Only text, no page number");
+            assert_eq!(page, None);
+        }
+
+        #[test]
+        fn escape_json_handles_quotes_controls_and_unicode() {
+            let escaped = escape_json("say \"hi\"\n\t\u{1}\u{FFFC} end");
+            assert_eq!(escaped, "say \\\"hi\\\"\\n\\t\\u0001\u{FFFC} end");
+        }
+
+        #[test]
+        fn build_covers_all_pages_sequentially() {
+            let records = build();
+            // 247 page files minus the zero-byte glossary_p246.
+            assert_eq!(records.len(), 246);
+            assert_eq!(records[0].id, "intro_p0");
+            assert_eq!(records[0].global_page, 0);
+            assert_eq!(records.last().unwrap().section, "glossary");
+            assert_eq!(records.last().unwrap().global_page, 245);
+            for (i, r) in records.iter().enumerate() {
+                assert_eq!(r.global_page, i, "page sequence breaks at record {i}");
+                assert!(!r.text.is_empty(), "empty text at {}", r.id);
+                assert!(r.text.chars().all(|c| c != '\r' && c != '\u{FFFC}'));
+                let last_line = r.text.lines().last().unwrap_or("").trim();
+                assert!(
+                    !last_line.chars().all(|c| c.is_ascii_digit()) || last_line.is_empty(),
+                    "trailing page number left in text at {}",
+                    r.id
+                );
+            }
+        }
+    }
 }
