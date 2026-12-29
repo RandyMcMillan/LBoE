@@ -75,13 +75,24 @@ His authority is adaptive rather than monumental. Enlil occupies space through c
 
 ### 6. Elder Enki — ruined Eridu and final testimony
 
-- White hair; face remains alert rather than fragile.
+- White hair and the full beard of his old age (tablet9_p149: 'bearded, tired, and old'); face remains alert rather than fragile.
 - Injured leg affects weight distribution and seated posture.
 - Simple weathered robe over an old technical underlayer.
 - No royal regalia.
 - Hands carry ink, clay, and water staining.
 - The stylus, water bowl, damp clay, and broken tablets are essential props.
 - Silhouette: narrowed, seated or braced, framed by empty architectural scale.
+
+## Source-text appearance canon
+
+The Lost Book of Enki on how the Anunnaki look (cited by this repository's page files):
+
+- One humanlike species: 'In our image and in our likeness Civilized Earthling is — except for the long life, he is we' (tablet9_p150). Same body plan throughout; difference is lifespan, never anatomy.
+- Beards belong to mature and elder males: Enki — 'bearded, tired, and old' (tablet9_p149); Anu's sons 'old and bearded' (tablet12_p203); beard removal is a mark of shame (tablet8_p142). Young states are clean-shaven.
+- Skin and hair benchmark: smooth skin, 'like beach sands' hair hue (Ti-Amat, tablet6_p108); hairiness marks a failed creature (tablet6_p101). The text never fixes Enki's own hair color; the approved dark-haired young/mission states stand.
+- Stature: tall and well-proportioned; Anu takes 'the tallest seat' (tablet4_p71).
+- They age visibly (tablet12_p203) — no agelessness, no glow.
+- Otherness is carried by gear — Eagle helmets, Fish suits, Testers — never anatomy (tablet3_p49, tablet8_p133).
 
 ## Expression and performance sheet
 
