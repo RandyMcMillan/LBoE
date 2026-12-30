@@ -69,6 +69,15 @@ cargo test --all-targets
 cargo fmt -- --check
 ```
 
+Install (cross-platform, per-user, no sudo — copies `lboe` and its sibling
+`enki-serve` into `~/.local/bin`; release archives also ship cargo-dist
+shell/PowerShell installers):
+
+```
+lboe --install
+lboe --uninstall
+```
+
 Clippy is invoked in CI with this exact lint configuration — run the same before
 committing Rust changes:
 
