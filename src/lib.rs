@@ -403,6 +403,10 @@ pub struct App {
     pub scroll: usize,
     pub wrapped_lines: Vec<String>,
     pub scrollbar_state: ScrollbarState,
+    pub agent_active: bool,
+    pub agent_input: String,
+    pub agent_transcript: Vec<(String, String)>,
+    pub agent_status: String,
 }
 
 impl App {
@@ -417,6 +421,38 @@ impl App {
             scroll: 0,
             wrapped_lines: Vec::new(),
             scrollbar_state: ScrollbarState::default(),
+            agent_active: false,
+            agent_input: String::new(),
+            agent_transcript: Vec::new(),
+            agent_status: String::new(),
+        }
+    }
+
+    /// Ask the Enki agent about the current page. Blocking HTTP call — the
+    /// event loop paints `agent_status` before invoking this.
+    pub fn ask_enki(&mut self) {
+        let question = self.agent_input.trim().to_string();
+        if question.is_empty() {
+            return;
+        }
+        self.agent_input.clear();
+
+        let raw = CHAPTERS[self.chapter_idx].pages[self.page_idx];
+        let (page_text, global) = corpus::normalize_page(raw);
+        let slug = corpus::section_slug(self.chapter_idx);
+        let page_id = format!("{slug}_p{}", global.unwrap_or(0));
+
+        let prompt = agent::enki_prompt(&page_id, &page_text, &question);
+        let addr =
+            std::env::var("LBOE_AGENT_ADDR").unwrap_or_else(|_| "127.0.0.1:9000".to_string());
+        let api_key = std::env::var("LBOE_AGENT_API_KEY").ok();
+
+        match agent::post_infer(&addr, api_key.as_deref(), &prompt, 400, 0.7) {
+            Ok(answer) => self.agent_transcript.push((question, answer)),
+            Err(e) => self.agent_transcript.push((
+                question,
+                format!("(enki is silent — is enki-serve running? {e})"),
+            )),
         }
     }
 
@@ -662,60 +698,116 @@ pub fn render_reading(f: &mut Frame, app: &mut App) {
         app.rebuild_cache(content_width);
     }
 
-    let visible: Vec<Line> = app
-        .wrapped_lines
-        .iter()
-        .skip(app.scroll)
-        .take(content_height)
-        .map(|l| {
-            if l.is_empty() {
-                Line::default()
-            } else {
-                Line::from(Span::styled(l.clone(), Style::default().fg(STONE)))
-            }
-        })
-        .collect();
+    if app.agent_active {
+        let agent_chunks = Layout::default()
+            .direction(Direction::Vertical)
+            .constraints([Constraint::Min(3), Constraint::Length(3)])
+            .split(content_area);
 
-    let para = Paragraph::new(visible)
+        let mut lines: Vec<Line> = Vec::new();
+        for (q, a) in &app.agent_transcript {
+            lines.push(Line::from(Span::styled(
+                format!(" You: {q}"),
+                Style::default().fg(AMBER).add_modifier(Modifier::BOLD),
+            )));
+            for l in wrap_text(a, content_width as usize) {
+                lines.push(Line::from(Span::styled(l, Style::default().fg(STONE))));
+            }
+            lines.push(Line::default());
+        }
+        if !app.agent_status.is_empty() {
+            lines.push(Line::from(Span::styled(
+                format!(" {}", app.agent_status),
+                Style::default().fg(AMBER),
+            )));
+        }
+        let start = lines.len().saturating_sub(agent_chunks[0].height as usize);
+        let visible: Vec<Line> = lines.into_iter().skip(start).collect();
+
+        let chat = Paragraph::new(visible)
+            .block(
+                Block::default()
+                    .borders(Borders::LEFT | Borders::RIGHT)
+                    .border_style(Style::default().fg(DIM)),
+            )
+            .wrap(Wrap { trim: false });
+        f.render_widget(chat, agent_chunks[0]);
+
+        let input = Paragraph::new(Line::from(vec![
+            Span::styled(" > ", Style::default().fg(AMBER)),
+            Span::styled(app.agent_input.clone(), Style::default().fg(STONE)),
+            Span::styled("\u{2588}", Style::default().fg(DIM)),
+        ]))
         .block(
             Block::default()
-                .borders(Borders::LEFT | Borders::RIGHT)
+                .borders(Borders::ALL)
                 .border_style(Style::default().fg(DIM)),
-        )
-        .wrap(Wrap { trim: false });
+        );
+        f.render_widget(input, agent_chunks[1]);
+    } else {
+        let visible: Vec<Line> = app
+            .wrapped_lines
+            .iter()
+            .skip(app.scroll)
+            .take(content_height)
+            .map(|l| {
+                if l.is_empty() {
+                    Line::default()
+                } else {
+                    Line::from(Span::styled(l.clone(), Style::default().fg(STONE)))
+                }
+            })
+            .collect();
 
-    f.render_widget(para, content_area);
+        let para = Paragraph::new(visible)
+            .block(
+                Block::default()
+                    .borders(Borders::LEFT | Borders::RIGHT)
+                    .border_style(Style::default().fg(DIM)),
+            )
+            .wrap(Wrap { trim: false });
 
-    let total_lines = app.wrapped_lines.len();
-    let scrollbar = Scrollbar::new(ScrollbarOrientation::VerticalRight)
-        .begin_symbol(Some("\u{2191}"))
-        .end_symbol(Some("\u{2193}"))
-        .track_symbol(Some("\u{2502}"))
-        .thumb_symbol("\u{2588}");
+        f.render_widget(para, content_area);
 
-    app.scrollbar_state =
-        ScrollbarState::new(total_lines.saturating_sub(content_height)).position(app.scroll);
+        let total_lines = app.wrapped_lines.len();
+        let scrollbar = Scrollbar::new(ScrollbarOrientation::VerticalRight)
+            .begin_symbol(Some("\u{2191}"))
+            .end_symbol(Some("\u{2193}"))
+            .track_symbol(Some("\u{2502}"))
+            .thumb_symbol("\u{2588}");
 
-    f.render_stateful_widget(
-        scrollbar,
-        content_area.inner(Margin {
-            vertical: 1,
-            horizontal: 0,
-        }),
-        &mut app.scrollbar_state,
-    );
+        app.scrollbar_state =
+            ScrollbarState::new(total_lines.saturating_sub(content_height)).position(app.scroll);
 
-    let footer = Paragraph::new(Line::from(vec![
+        f.render_stateful_widget(
+            scrollbar,
+            content_area.inner(Margin {
+                vertical: 1,
+                horizontal: 0,
+            }),
+            &mut app.scrollbar_state,
+        );
+    }
+
+    let mut footer_spans = vec![
         Span::styled(" \u{2191}\u{2193} ", Style::default().fg(AMBER)),
         Span::styled("Scroll  ", Style::default().fg(DIM)),
         Span::styled(" \u{2190}\u{2192} ", Style::default().fg(AMBER)),
         Span::styled("Prev/Next Page  ", Style::default().fg(DIM)),
-        Span::styled(" Esc ", Style::default().fg(AMBER)),
-        Span::styled("Contents  ", Style::default().fg(DIM)),
-        Span::styled(" q ", Style::default().fg(AMBER)),
-        Span::styled("Quit", Style::default().fg(DIM)),
-    ]))
-    .alignment(Alignment::Center);
+    ];
+    if app.agent_active {
+        footer_spans.push(Span::styled(" Enter ", Style::default().fg(AMBER)));
+        footer_spans.push(Span::styled("Ask  ", Style::default().fg(DIM)));
+    } else {
+        footer_spans.push(Span::styled(" a ", Style::default().fg(AMBER)));
+        footer_spans.push(Span::styled("Ask Enki  ", Style::default().fg(DIM)));
+    }
+    footer_spans.push(Span::styled(" Esc ", Style::default().fg(AMBER)));
+    footer_spans.push(Span::styled("Contents  ", Style::default().fg(DIM)));
+    footer_spans.push(Span::styled(" q ", Style::default().fg(AMBER)));
+    footer_spans.push(Span::styled("Quit", Style::default().fg(DIM)));
+
+    let footer = Paragraph::new(Line::from(footer_spans)).alignment(Alignment::Center);
     f.render_widget(footer, chunks[1]);
 }
 
@@ -784,24 +876,50 @@ fn event_loop<B: ratatui::backend::Backend>(terminal: &mut Terminal<B>) -> Resul
                         let size = terminal.size()?;
                         let content_height = size.height.saturating_sub(6) as usize;
                         let content_width = size.width.saturating_sub(4);
-                        match key.code {
-                            KeyCode::Char('q') | KeyCode::Char('Q') => break,
-                            KeyCode::Esc | KeyCode::Char('h') => {
-                                app.view = View::Toc;
+                        if app.agent_active {
+                            match key.code {
+                                KeyCode::Esc => app.agent_active = false,
+                                KeyCode::Enter => {
+                                    app.agent_status = "Enki is thinking\u{2026}".to_string();
+                                    terminal.draw(|f| {
+                                        if app.view == View::Toc {
+                                            render_toc(f, &mut app);
+                                        } else {
+                                            render_reading(f, &mut app);
+                                        }
+                                    })?;
+                                    app.ask_enki();
+                                    app.agent_status.clear();
+                                }
+                                KeyCode::Char(c) => app.agent_input.push(c),
+                                KeyCode::Backspace => {
+                                    app.agent_input.pop();
+                                }
+                                _ => {}
                             }
-                            KeyCode::Down | KeyCode::Char('j') => {
-                                app.scroll_down(content_height);
+                        } else {
+                            match key.code {
+                                KeyCode::Char('q') | KeyCode::Char('Q') => break,
+                                KeyCode::Esc | KeyCode::Char('h') => {
+                                    app.view = View::Toc;
+                                }
+                                KeyCode::Char('a') | KeyCode::Char('A') => {
+                                    app.agent_active = true;
+                                }
+                                KeyCode::Down | KeyCode::Char('j') => {
+                                    app.scroll_down(content_height);
+                                }
+                                KeyCode::Up | KeyCode::Char('k') => {
+                                    app.scroll_up();
+                                }
+                                KeyCode::Right | KeyCode::Char('n') | KeyCode::PageDown => {
+                                    app.next_page(content_width);
+                                }
+                                KeyCode::Left | KeyCode::Char('p') | KeyCode::PageUp => {
+                                    app.prev_page(content_width);
+                                }
+                                _ => {}
                             }
-                            KeyCode::Up | KeyCode::Char('k') => {
-                                app.scroll_up();
-                            }
-                            KeyCode::Right | KeyCode::Char('n') | KeyCode::PageDown => {
-                                app.next_page(content_width);
-                            }
-                            KeyCode::Left | KeyCode::Char('p') | KeyCode::PageUp => {
-                                app.prev_page(content_width);
-                            }
-                            _ => {}
                         }
                     }
                 }
@@ -835,7 +953,7 @@ pub mod corpus {
     }
 
     /// Machine-friendly section slug for a chapter-catalogue index.
-    fn section_slug(index: usize) -> &'static str {
+    pub fn section_slug(index: usize) -> &'static str {
         match index {
             0 => "intro",
             1..=14 => match index {
@@ -1032,3 +1150,7 @@ pub mod corpus {
         }
     }
 }
+
+// ── Agent module ───────────────────────────────────────────────────────────────
+
+pub mod agent;
