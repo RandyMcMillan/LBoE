@@ -82,7 +82,9 @@ they will be picked up by CI automatically.
 
 TUI keybindings (for manual verification): TOC view — `↑/↓` or `j/k` navigate,
 `Enter`/`l` open a chapter, `q` quit. Reading view — `↑/↓`/`j/k` scroll,
-`←/→`/`p`/`n`/`PgUp`/`PgDn` change pages, `Esc`/`h` back to TOC, `q` quit.
+`←/→`/`p`/`n`/`PgUp`/`PgDn` change pages, `a` open the Enki agent panel
+(needs `enki-serve` running; address via `LBOE_AGENT_ADDR`, key via
+`LBOE_AGENT_API_KEY`), `Esc`/`h` back to TOC, `q` quit.
 
 The app runs in raw mode on the alternate screen; `cargo run` needs a real
 terminal. Verify builds headlessly with `cargo build`/`cargo clippy` instead.
