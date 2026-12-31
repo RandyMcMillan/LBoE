@@ -6,6 +6,7 @@ description = "Lost Book of Enki - A TUI reader for Zecharia Sitchin's work"
 authors = ["RandyMcMillan"]
 license = "MIT"
 repository = "https://github.com/RandyMcMillan/LBoE"
+default-run = "lboe"
 
 [workspace]
 members = ["."]
