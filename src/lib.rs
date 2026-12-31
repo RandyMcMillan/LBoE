@@ -1,10 +1,12 @@
+#[cfg(feature = "terminal")]
 use crossterm::{
     event::{self, DisableMouseCapture, EnableMouseCapture, Event, KeyCode, KeyEventKind},
     execute,
     terminal::{disable_raw_mode, enable_raw_mode, EnterAlternateScreen, LeaveAlternateScreen},
 };
+#[cfg(feature = "terminal")]
+use ratatui::backend::CrosstermBackend;
 use ratatui::{
-    backend::CrosstermBackend,
     layout::{Alignment, Constraint, Direction, Layout, Margin},
     style::{Color, Modifier, Style},
     text::{Line, Span},
@@ -15,6 +17,30 @@ use ratatui::{
     Frame, Terminal,
 };
 use std::io;
+
+// ── Key input (platform-neutral; converted from crossterm or ratzilla) ────────
+
+pub enum Key {
+    Char(char),
+    Enter,
+    Esc,
+    Up,
+    Down,
+    Left,
+    Right,
+    PageUp,
+    PageDown,
+    Backspace,
+    Other,
+}
+
+/// What a handled key wants the loop to do next.
+pub enum KeyResult {
+    Continue,
+    Quit,
+    /// Enter pressed in the agent panel (native builds ask; web ignores).
+    AskAgent,
+}
 
 // ── Embedded text files ────────────────────────────────────────────────────────
 
@@ -430,6 +456,7 @@ impl App {
 
     /// Ask the Enki agent about the current page. Blocking HTTP call — the
     /// event loop paints `agent_status` before invoking this.
+    #[cfg(feature = "terminal")]
     pub fn ask_enki(&mut self) {
         let question = self.agent_input.trim().to_string();
         if question.is_empty() {
@@ -512,6 +539,58 @@ impl App {
     pub fn toc_prev(&mut self) {
         let i = self.toc_state.selected().unwrap_or(0);
         self.toc_state.select(Some(i.saturating_sub(1)));
+    }
+
+    /// Handle one key press for the current view. Platform loops convert their
+    /// native key codes to `Key` and call this.
+    pub fn handle_key(&mut self, key: Key, content_height: usize, content_width: u16) -> KeyResult {
+        match self.view {
+            View::Toc => match key {
+                Key::Char('q') | Key::Char('Q') => return KeyResult::Quit,
+                Key::Down | Key::Char('j') => self.toc_next(),
+                Key::Up | Key::Char('k') => self.toc_prev(),
+                Key::Enter | Key::Char('l') => {
+                    if let Some(idx) = self.toc_state.selected() {
+                        self.open_chapter(idx, content_width);
+                    }
+                }
+                _ => {}
+            },
+            View::Reading => {
+                if self.agent_active {
+                    match key {
+                        Key::Esc => self.agent_active = false,
+                        Key::Enter => return KeyResult::AskAgent,
+                        Key::Char(c) => self.agent_input.push(c),
+                        Key::Backspace => {
+                            self.agent_input.pop();
+                        }
+                        _ => {}
+                    }
+                } else {
+                    match key {
+                        Key::Char('q') | Key::Char('Q') => return KeyResult::Quit,
+                        Key::Esc | Key::Char('h') => self.view = View::Toc,
+                        Key::Char('a') | Key::Char('A') => {
+                            #[cfg(feature = "terminal")]
+                            {
+                                self.agent_active = true;
+                            }
+                        }
+                        Key::Down | Key::Char('j') => self.scroll_down(content_height),
+                        Key::Up | Key::Char('k') => self.scroll_up(),
+                        Key::Right | Key::Char('n') | Key::PageDown => {
+                            self.next_page(content_width);
+                        }
+                        Key::Left | Key::Char('p') | Key::PageUp => {
+                            self.prev_page(content_width);
+                        }
+                        _ => {}
+                    }
+                }
+            }
+        }
+        KeyResult::Continue
     }
 }
 
@@ -813,6 +892,7 @@ pub fn render_reading(f: &mut Frame, app: &mut App) {
 
 // ── Entry point ───────────────────────────────────────────────────────────────
 
+#[cfg(all(feature = "terminal", not(target_arch = "wasm32")))]
 pub fn run_app() -> Result<(), io::Error> {
     enable_raw_mode()?;
     let mut stdout = io::stdout();
@@ -833,7 +913,8 @@ pub fn run_app() -> Result<(), io::Error> {
     result
 }
 
-fn event_loop<B: ratatui::backend::Backend>(terminal: &mut Terminal<B>) -> Result<(), io::Error> {
+#[cfg(all(feature = "terminal", not(target_arch = "wasm32")))]
+fn event_loop(terminal: &mut Terminal<CrosstermBackend<io::Stdout>>) -> Result<(), io::Error> {
     let mut app = App::new();
     let mut last_width: u16 = 0;
 
@@ -855,77 +936,124 @@ fn event_loop<B: ratatui::backend::Backend>(terminal: &mut Terminal<B>) -> Resul
                 if key.kind != KeyEventKind::Press {
                     continue;
                 }
-                match app.view {
-                    View::Toc => match key.code {
-                        KeyCode::Char('q') | KeyCode::Char('Q') => break,
-                        KeyCode::Down | KeyCode::Char('j') => app.toc_next(),
-                        KeyCode::Up | KeyCode::Char('k') => app.toc_prev(),
-                        KeyCode::Enter | KeyCode::Char('l') => {
-                            if let Some(idx) = app.toc_state.selected() {
-                                let w = terminal
-                                    .size()
-                                    .map(|s| s.width.saturating_sub(4))
-                                    .unwrap_or(80);
-                                app.open_chapter(idx, w);
-                                last_width = terminal.size()?.width;
+                let key = match key.code {
+                    KeyCode::Char(c) => Key::Char(c),
+                    KeyCode::Enter => Key::Enter,
+                    KeyCode::Esc => Key::Esc,
+                    KeyCode::Up => Key::Up,
+                    KeyCode::Down => Key::Down,
+                    KeyCode::Left => Key::Left,
+                    KeyCode::Right => Key::Right,
+                    KeyCode::PageUp => Key::PageUp,
+                    KeyCode::PageDown => Key::PageDown,
+                    KeyCode::Backspace => Key::Backspace,
+                    _ => Key::Other,
+                };
+                let size = terminal.size()?;
+                let content_height = size.height.saturating_sub(6) as usize;
+                let content_width = size.width.saturating_sub(4);
+                match app.handle_key(key, content_height, content_width) {
+                    KeyResult::Continue => {}
+                    KeyResult::Quit => break,
+                    KeyResult::AskAgent => {
+                        app.agent_status = "Enki is thinking\u{2026}".to_string();
+                        terminal.draw(|f| {
+                            if app.view == View::Toc {
+                                render_toc(f, &mut app);
+                            } else {
+                                render_reading(f, &mut app);
                             }
-                        }
-                        _ => {}
-                    },
-                    View::Reading => {
-                        let size = terminal.size()?;
-                        let content_height = size.height.saturating_sub(6) as usize;
-                        let content_width = size.width.saturating_sub(4);
-                        if app.agent_active {
-                            match key.code {
-                                KeyCode::Esc => app.agent_active = false,
-                                KeyCode::Enter => {
-                                    app.agent_status = "Enki is thinking\u{2026}".to_string();
-                                    terminal.draw(|f| {
-                                        if app.view == View::Toc {
-                                            render_toc(f, &mut app);
-                                        } else {
-                                            render_reading(f, &mut app);
-                                        }
-                                    })?;
-                                    app.ask_enki();
-                                    app.agent_status.clear();
-                                }
-                                KeyCode::Char(c) => app.agent_input.push(c),
-                                KeyCode::Backspace => {
-                                    app.agent_input.pop();
-                                }
-                                _ => {}
-                            }
-                        } else {
-                            match key.code {
-                                KeyCode::Char('q') | KeyCode::Char('Q') => break,
-                                KeyCode::Esc | KeyCode::Char('h') => {
-                                    app.view = View::Toc;
-                                }
-                                KeyCode::Char('a') | KeyCode::Char('A') => {
-                                    app.agent_active = true;
-                                }
-                                KeyCode::Down | KeyCode::Char('j') => {
-                                    app.scroll_down(content_height);
-                                }
-                                KeyCode::Up | KeyCode::Char('k') => {
-                                    app.scroll_up();
-                                }
-                                KeyCode::Right | KeyCode::Char('n') | KeyCode::PageDown => {
-                                    app.next_page(content_width);
-                                }
-                                KeyCode::Left | KeyCode::Char('p') | KeyCode::PageUp => {
-                                    app.prev_page(content_width);
-                                }
-                                _ => {}
-                            }
-                        }
+                        })?;
+                        app.ask_enki();
+                        app.agent_status.clear();
                     }
                 }
+                last_width = terminal.size()?.width;
             }
         }
     }
+
+    Ok(())
+}
+
+/// Web build: the same reader on a ratzilla backend, driven by browser key
+/// events. The agent panel is native-only in this version (no wasm client).
+#[cfg(target_arch = "wasm32")]
+mod wasm_critical_section {
+    // ratatui-core requires a critical-section implementation on
+    // wasm32-unknown-unknown; the browser is single-threaded here, so the
+    // acquire/release pair is a no-op.
+    struct WasmCriticalSection;
+
+    unsafe impl critical_section::Impl for WasmCriticalSection {
+        unsafe fn acquire() -> critical_section::RawRestoreState {}
+
+        unsafe fn release(_: critical_section::RawRestoreState) {}
+    }
+
+    critical_section::set_impl!(WasmCriticalSection);
+}
+
+#[cfg(target_arch = "wasm32")]
+pub fn run_app() -> Result<(), io::Error> {
+    use ratzilla::event::KeyCode as WebKey;
+    use ratzilla::{DomBackend, WebRenderer};
+    use std::cell::RefCell;
+    use std::rc::Rc;
+
+    let app = Rc::new(RefCell::new(App::new()));
+    let size_cell = Rc::new(std::cell::Cell::new((100u16, 30u16)));
+    let last_width = Rc::new(std::cell::Cell::new(0u16));
+
+    let backend = DomBackend::new().map_err(io::Error::other)?;
+    let mut terminal = Terminal::new(backend).map_err(io::Error::other)?;
+
+    terminal
+        .on_key_event({
+            let app = app.clone();
+            let size_cell = size_cell.clone();
+            move |key_event| {
+                let key = match key_event.code {
+                    WebKey::Char(c) => Key::Char(c),
+                    WebKey::Enter => Key::Enter,
+                    WebKey::Esc => Key::Esc,
+                    WebKey::Up => Key::Up,
+                    WebKey::Down => Key::Down,
+                    WebKey::Left => Key::Left,
+                    WebKey::Right => Key::Right,
+                    WebKey::PageUp => Key::PageUp,
+                    WebKey::PageDown => Key::PageDown,
+                    WebKey::Backspace => Key::Backspace,
+                    _ => Key::Other,
+                };
+                let (w, h) = size_cell.get();
+                let content_width = w.saturating_sub(4);
+                let content_height = h.saturating_sub(6) as usize;
+                app.borrow_mut()
+                    .handle_key(key, content_height, content_width);
+            }
+        })
+        .map_err(io::Error::other)?;
+
+    terminal.draw_web({
+        let app = app.clone();
+        let size_cell = size_cell.clone();
+        let last_width = last_width.clone();
+        move |f: &mut Frame| {
+            let mut app = app.borrow_mut();
+            let area = f.area();
+            size_cell.set((area.width, area.height));
+            let w = area.width.saturating_sub(4);
+            if app.view == View::Reading && w != last_width.get() {
+                app.rebuild_cache(w);
+                last_width.set(w);
+            }
+            match app.view {
+                View::Toc => render_toc(f, &mut app),
+                View::Reading => render_reading(f, &mut app),
+            }
+        }
+    });
 
     Ok(())
 }
@@ -1153,8 +1281,10 @@ pub mod corpus {
 
 // ── Agent module ───────────────────────────────────────────────────────────────
 
+#[cfg(feature = "terminal")]
 pub mod agent;
 
 // ── Installer ──────────────────────────────────────────────────────────────────
 
+#[cfg(feature = "terminal")]
 pub mod install;

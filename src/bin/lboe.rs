@@ -1,3 +1,4 @@
+#[cfg(feature = "terminal")]
 fn main() -> Result<(), std::io::Error> {
     let args: Vec<String> = std::env::args().skip(1).collect();
     let has = |flag: &str| args.iter().any(|a| a == flag);
@@ -33,5 +34,10 @@ fn main() -> Result<(), std::io::Error> {
     if has("--uninstall") {
         return lboe::install::uninstall_current();
     }
+    lboe::run_app()
+}
+
+#[cfg(not(feature = "terminal"))]
+fn main() -> Result<(), std::io::Error> {
     lboe::run_app()
 }
