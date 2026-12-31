@@ -123,8 +123,10 @@ pub fn uninstall_current() -> io::Result<()> {
 
 /// Noto Sans Cuneiform (OFL) — covers Unicode blocks U+12000–U+1254F so
 /// terminals with system font fallback can render original cuneiform.
+/// Hosted in this repo (assets/fonts/) so the installer and the GitHub Pages
+/// site share one origin we control; the OFL license ships alongside.
 pub const CUNEIFORM_FONT_URL: &str =
-    "https://github.com/google/fonts/raw/main/ofl/notosanscuneiform/NotoSansCuneiform-Regular.ttf";
+    "https://raw.githubusercontent.com/RandyMcMillan/LBoE/master/assets/fonts/NotoSansCuneiform-Regular.ttf";
 pub const CUNEIFORM_FONT_NAME: &str = "NotoSansCuneiform-Regular.ttf";
 pub const CUNEIFORM_FONT_SHA256: &str =
     "b4e0a892514fcb1beb081c8b652fb36689f77105491d1796c2c3f5a59b4524d2";

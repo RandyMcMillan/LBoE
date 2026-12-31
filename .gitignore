@@ -27,3 +27,6 @@
 !screenplay/art/images/*.png
 !examples/
 !examples/*.rs
+!assets/
+!assets/fonts/
+!assets/fonts/*.ttf
