@@ -1035,6 +1035,61 @@ pub fn run_app() -> Result<(), io::Error> {
         })
         .map_err(io::Error::other)?;
 
+    // Mouse: left-click a TOC row to open that chapter (row 4 is the first
+    // item: 1 border row + 3 subtitle rows).
+    use ratzilla::event::{MouseButton, MouseEventKind};
+    terminal
+        .on_mouse_event({
+            let app = app.clone();
+            let size_cell = size_cell.clone();
+            move |event| {
+                if event.kind != MouseEventKind::SingleClick(MouseButton::Left) {
+                    return;
+                }
+                let mut app = app.borrow_mut();
+                if app.view != View::Toc {
+                    return;
+                }
+                let idx = event.row.saturating_sub(4) as usize;
+                if idx < CHAPTERS.len() {
+                    let (w, _) = size_cell.get();
+                    app.toc_state.select(Some(idx));
+                    app.open_chapter(idx, w.saturating_sub(4));
+                }
+            }
+        })
+        .map_err(io::Error::other)?;
+
+    // Mouse wheel: ratzilla does not map wheel events, so attach a raw
+    // listener that scrolls the reading view line by line.
+    if let Some(el) = ratzilla::web_sys::window()
+        .and_then(|w| w.document())
+        .and_then(|d| d.get_element_by_id("app_ratzilla_grid"))
+    {
+        use wasm_bindgen::JsCast;
+        let app = app.clone();
+        let size_cell = size_cell.clone();
+        let target: ratzilla::web_sys::EventTarget = el.into();
+        let cb = wasm_bindgen::closure::Closure::<dyn FnMut(ratzilla::web_sys::WheelEvent)>::new(
+            move |e: ratzilla::web_sys::WheelEvent| {
+                e.prevent_default();
+                let dy = e.delta_y();
+                let mut app = app.borrow_mut();
+                let (_, h) = size_cell.get();
+                if app.view == View::Reading && !app.agent_active {
+                    let content_height = h.saturating_sub(6) as usize;
+                    if dy > 0.0 {
+                        app.scroll_down(content_height);
+                    } else if dy < 0.0 {
+                        app.scroll_up();
+                    }
+                }
+            },
+        );
+        let _ = target.add_event_listener_with_callback("wheel", cb.as_ref().unchecked_ref());
+        cb.forget();
+    }
+
     terminal.draw_web({
         let app = app.clone();
         let size_cell = size_cell.clone();

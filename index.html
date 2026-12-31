@@ -54,18 +54,23 @@
       #hint a {
         color: #8a6d3b;
       }
+      #app_ratzilla_grid:focus {
+        outline: none;
+      }
     </style>
   </head>
   <body>
     <script type="module">
       window.addEventListener("TrunkApplicationStarted", (_) => {
-        console.log("lboe reader initialized");
+        // Focus the ratzilla grid so keyboard input works without a click first.
+        document.getElementById("app_ratzilla_grid")?.focus();
       });
     </script>
     <div id="app"></div>
     <div id="hint">
       keys: &uarr;/&darr; or j/k navigate &middot; Enter opens a chapter &middot;
-      PgUp/PgDn changes pages &middot; Esc contents &middot; q back
+      PgUp/PgDn changes pages &middot; Esc contents &middot; mouse: click a
+      chapter to open it, wheel scrolls
       &middot; <a href="legacy.html">classic site</a>
     </div>
   </body>

@@ -1876,6 +1876,8 @@ dependencies = [
  "tiny_http",
  "tokenizers 0.21.4",
  "unicode-width",
+ "wasm-bindgen",
+ "web-sys",
 ]
 
 [[package]]
