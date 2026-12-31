@@ -31,11 +31,13 @@
         background-color: #171310;
         color: #c9b18c;
       }
-      /* The ratzilla grid mounts here; 100 cols x 34 rows at 16px/1.2 line-height.
-         Fixed size keeps the layout stable across window resizes. */
+      /* The ratzilla grid mounts here. Full width like a terminal window;
+         height stays fixed (34 rows at 16px/1.2 line-height) and the block
+         centers vertically. The wrap cache rebuilds on width changes. */
       #app {
-        width: 100ch;
+        width: 100%;
         height: 40.8em;
+        max-width: 100vw;
       }
       #app pre,
       pre {
