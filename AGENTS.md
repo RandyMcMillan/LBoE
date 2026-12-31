@@ -75,8 +75,13 @@ shell/PowerShell installers):
 
 ```
 lboe --install
+lboe --install --with-cuneiform-font
 lboe --uninstall
 ```
+
+`--with-cuneiform-font` installs Noto Sans Cuneiform (OFL, hash-pinned
+download) per-user so terminals with system font fallback can render
+original cuneiform (U+12000–U+1254F).
 
 Clippy is invoked in CI with this exact lint configuration — run the same before
 committing Rust changes:

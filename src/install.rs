@@ -119,6 +119,105 @@ pub fn uninstall_current() -> io::Result<()> {
     uninstall(&dir, &["lboe", "enki-serve"])
 }
 
+// ── Cuneiform font ─────────────────────────────────────────────────────────────
+
+/// Noto Sans Cuneiform (OFL) — covers Unicode blocks U+12000–U+1254F so
+/// terminals with system font fallback can render original cuneiform.
+pub const CUNEIFORM_FONT_URL: &str =
+    "https://github.com/google/fonts/raw/main/ofl/notosanscuneiform/NotoSansCuneiform-Regular.ttf";
+pub const CUNEIFORM_FONT_NAME: &str = "NotoSansCuneiform-Regular.ttf";
+pub const CUNEIFORM_FONT_SHA256: &str =
+    "b4e0a892514fcb1beb081c8b652fb36689f77105491d1796c2c3f5a59b4524d2";
+
+/// Per-user font directory for a platform. Pure function for testability.
+pub fn font_dir(home: Option<&Path>, os: &str) -> Option<PathBuf> {
+    match os {
+        "macos" => home.map(|h| h.join("Library").join("Fonts")),
+        "windows" => std::env::var_os("LOCALAPPDATA")
+            .map(PathBuf::from)
+            .map(|l| l.join("Microsoft").join("Windows").join("Fonts")),
+        _ => home.map(|h| h.join(".local").join("share").join("fonts")),
+    }
+}
+
+fn sha256_hex(path: &Path) -> io::Result<String> {
+    let out = if std::env::consts::OS == "windows" {
+        std::process::Command::new("certutil")
+            .args(["-hashfile"])
+            .arg(path)
+            .arg("SHA256")
+            .output()?
+    } else {
+        std::process::Command::new("shasum")
+            .args(["-a", "256"])
+            .arg(path)
+            .output()?
+    };
+    let text = String::from_utf8_lossy(&out.stdout);
+    let hex: String = text
+        .chars()
+        .filter(|c| c.is_ascii_hexdigit())
+        .collect::<String>()
+        .to_lowercase();
+    if hex.len() >= 64 {
+        Ok(hex[..64].to_string())
+    } else {
+        Err(io::Error::new(
+            io::ErrorKind::InvalidData,
+            "could not compute sha256 of downloaded font",
+        ))
+    }
+}
+
+/// `lboe --install --with-cuneiform-font` step. Downloads via curl (TLS),
+/// pins the sha256, installs per-user. No-op when already present.
+pub fn install_cuneiform_font() -> io::Result<()> {
+    let dir = font_dir(home_dir().as_deref(), std::env::consts::OS)
+        .ok_or_else(|| io::Error::new(io::ErrorKind::NotFound, "no font directory found"))?;
+    let dest = dir.join(CUNEIFORM_FONT_NAME);
+    if dest.exists() {
+        println!("font already installed: {}", dest.display());
+        return Ok(());
+    }
+
+    fs::create_dir_all(&dir)?;
+    let tmp = dir.join(format!("{CUNEIFORM_FONT_NAME}.download"));
+    println!("downloading {CUNEIFORM_FONT_NAME}...");
+    let status = std::process::Command::new("curl")
+        .args(["-sL", "--fail", "--max-time", "120", "-o"])
+        .arg(&tmp)
+        .arg(CUNEIFORM_FONT_URL)
+        .status()?;
+    if !status.success() {
+        let _ = fs::remove_file(&tmp);
+        return Err(io::Error::new(
+            io::ErrorKind::Other,
+            format!("font download failed (curl exit {status})"),
+        ));
+    }
+
+    let digest = sha256_hex(&tmp)?;
+    if digest != CUNEIFORM_FONT_SHA256 {
+        let _ = fs::remove_file(&tmp);
+        return Err(io::Error::new(
+            io::ErrorKind::InvalidData,
+            format!("font checksum mismatch: got {digest}"),
+        ));
+    }
+
+    fs::rename(&tmp, &dest)?;
+    println!("installed {}", dest.display());
+
+    if std::env::consts::OS == "linux" {
+        let _ = std::process::Command::new("fc-cache").arg("-f").status();
+    }
+    if std::env::consts::OS == "windows" {
+        println!("note: register the font per-user to use it system-wide:");
+        println!("  HKCU\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Fonts");
+    }
+    Ok(())
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -129,6 +228,14 @@ mod tests {
         assert_eq!(dir, Path::new("/home/enki/.local/bin"));
         let dir = default_install_dir(Some(Path::new("C:\\Users\\enki")), "windows").unwrap();
         assert_eq!(dir, Path::new("C:\\Users\\enki").join(".local").join("bin"));
+    }
+
+    #[test]
+    fn font_dir_is_per_user_per_platform() {
+        let mac = font_dir(Some(Path::new("/Users/enki")), "macos").unwrap();
+        assert_eq!(mac, Path::new("/Users/enki/Library/Fonts"));
+        let linux = font_dir(Some(Path::new("/home/enki")), "linux").unwrap();
+        assert_eq!(linux, Path::new("/home/enki/.local/share/fonts"));
     }
 
     #[test]
