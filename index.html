@@ -27,9 +27,17 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
+        gap: 14px;
         background-color: #171310;
         color: #c9b18c;
       }
+      /* The ratzilla grid mounts here; 100 cols x 34 rows at 16px/1.2 line-height.
+         Fixed size keeps the layout stable across window resizes. */
+      #app {
+        width: 100ch;
+        height: 40.8em;
+      }
+      #app pre,
       pre {
         font-family: "Noto Sans Cuneiform", ui-monospace, SFMono-Regular, Menlo,
           Consolas, monospace;
@@ -54,6 +62,7 @@
         console.log("lboe reader initialized");
       });
     </script>
+    <div id="app"></div>
     <div id="hint">
       keys: &uarr;/&darr; or j/k navigate &middot; Enter opens a chapter &middot;
       PgUp/PgDn changes pages &middot; Esc contents &middot; q back

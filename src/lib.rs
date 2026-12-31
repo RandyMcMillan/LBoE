@@ -1005,7 +1005,7 @@ pub fn run_app() -> Result<(), io::Error> {
     let size_cell = Rc::new(std::cell::Cell::new((100u16, 30u16)));
     let last_width = Rc::new(std::cell::Cell::new(0u16));
 
-    let backend = DomBackend::new().map_err(io::Error::other)?;
+    let backend = DomBackend::new_by_id("app").map_err(io::Error::other)?;
     let mut terminal = Terminal::new(backend).map_err(io::Error::other)?;
 
     terminal
