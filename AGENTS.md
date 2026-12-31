@@ -83,6 +83,19 @@ lboe --uninstall
 download) per-user so terminals with system font fallback can render
 original cuneiform (U+12000–U+1254F).
 
+Web (WASM) build — the same reader in the browser via ratzilla, deployed
+to GitHub Pages by `.github/workflows/web.yml`:
+
+```
+rustup target add wasm32-unknown-unknown
+trunk build --release     # outputs dist/; serve locally with: trunk serve
+```
+
+The wasm build is `--no-default-features` (native-only modules — agent,
+install, the candle server — are gated behind the default `terminal`
+feature). The agent panel and enki-serve are native-only; `legacy.html`
+preserves the former Pages landing inside the web bundle.
+
 Clippy is invoked in CI with this exact lint configuration — run the same before
 committing Rust changes:
 
